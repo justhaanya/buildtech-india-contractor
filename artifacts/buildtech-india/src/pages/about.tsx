@@ -69,29 +69,27 @@ export default function About() {
                 </a>
               </Button>
             </div>
-            <div className="space-y-6">
-              <div className="bg-muted/50 rounded-sm p-8 border border-border">
-                <blockquote className="text-xl font-serif italic text-foreground leading-relaxed">
+            <div className="space-y-8">
+              <div className="relative pl-6 border-l-2 border-primary/40">
+                <blockquote className="text-lg text-foreground/80 italic leading-relaxed">
                   "Every wall I build, every floor I tile — I do it as if it is my own home. That is my promise."
                 </blockquote>
-                <p className="mt-4 font-bold text-primary">— Sayyed Aslam, Founder</p>
+                <p className="mt-3 text-sm font-semibold text-primary tracking-wide">SAYYED ASLAM, FOUNDER</p>
               </div>
-              <div className="grid grid-cols-2 gap-4">
-                <div className="bg-primary text-primary-foreground rounded-sm p-6 text-center">
-                  <div className="text-4xl font-bold mb-1">30+</div>
-                  <div className="text-sm font-medium opacity-90">Years in Thane</div>
+              <div className="flex items-center gap-8 flex-wrap">
+                <div className="flex items-baseline gap-1.5">
+                  <span className="text-3xl font-bold text-primary">30+</span>
+                  <span className="text-xs text-muted-foreground uppercase tracking-wider">Years</span>
                 </div>
-                <div className="bg-card border border-border rounded-sm p-6 text-center">
-                  <div className="text-4xl font-bold text-foreground mb-1">500+</div>
-                  <div className="text-sm font-medium text-muted-foreground">Projects Done</div>
+                <div className="w-px h-8 bg-border" />
+                <div className="flex items-baseline gap-1.5">
+                  <span className="text-3xl font-bold text-foreground">500+</span>
+                  <span className="text-xs text-muted-foreground uppercase tracking-wider">Projects</span>
                 </div>
-                <div className="bg-card border border-border rounded-sm p-6 text-center">
-                  <div className="text-4xl font-bold text-foreground mb-1">1000+</div>
-                  <div className="text-sm font-medium text-muted-foreground">Happy Families</div>
-                </div>
-                <div className="bg-primary/10 border border-primary/20 rounded-sm p-6 text-center">
-                  <div className="text-4xl font-bold text-primary mb-1">100%</div>
-                  <div className="text-sm font-medium text-muted-foreground">Client Satisfaction</div>
+                <div className="w-px h-8 bg-border" />
+                <div className="flex items-baseline gap-1.5">
+                  <span className="text-3xl font-bold text-foreground">1000+</span>
+                  <span className="text-xs text-muted-foreground uppercase tracking-wider">Families</span>
                 </div>
               </div>
             </div>
