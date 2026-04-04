@@ -2,14 +2,14 @@ import { Link } from "wouter";
 import { Home, Wrench, Paintbrush, Layers, Droplets, Zap, HardHat, Settings, CheckCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-import imgConstruction from "@assets/IMG-20260404-WA0091_(2)_1775329211713.jpg";
-import imgRenovation from "@assets/IMG-20260404-WA0036_(2)_1775329211676.jpg";
-import imgTiling from "@assets/IMG-20260404-WA0054_(3)_1775329211703.jpg";
+import imgConstruction from "@assets/IMG-20260404-WA0078_(2)_1775329211681.jpg";
+import imgRenovation from "@assets/IMG-20260404-WA0041_(3)_1775329211692.jpg";
+import imgTiling from "@assets/IMG-20260404-WA0077_(3)_1775329211707.jpg";
 import imgPainting from "@assets/IMG-20260404-WA0090_(2)_1775329211711.jpg";
-import imgWaterproofing from "@assets/IMG-20260404-WA0089_(3)_1775329211696.jpg";
+import imgWaterproofing from "@assets/IMG-20260404-WA0100_(2)_1775329211715.jpg";
 import imgPlumbing from "@assets/IMG-20260404-WA0073_(3)_1775329211690.jpg";
-import imgElectrical from "@assets/IMG-20260404-WA0032_(2)_1775329211716.jpg";
-import imgCeiling from "@assets/IMG-20260404-WA0082_(2)_1775329211684.jpg";
+import imgElectrical from "@assets/IMG-20260404-WA0068_(3)_1775329211699.jpg";
+import imgCeiling from "@assets/IMG-20260404-WA0086_(2)_1775329211685.jpg";
 
 const services = [
   {
