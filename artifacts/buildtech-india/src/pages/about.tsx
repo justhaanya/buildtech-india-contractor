@@ -25,13 +25,6 @@ const values = [
   },
 ];
 
-const milestones = [
-  { year: "1994", event: "Started as a small masonry contractor in Thane" },
-  { year: "2000", event: "Expanded to full residential construction services" },
-  { year: "2008", event: "Completed 100th project — a landmark apartment complex in Thane West" },
-  { year: "2015", event: "Added interior finishing, tiling and painting division" },
-  { year: "2024", event: "30+ years serving Thane with 500+ projects completed" },
-];
 
 export default function About() {
   return (
@@ -121,29 +114,6 @@ export default function About() {
                 </div>
                 <h3 className="font-bold text-foreground mb-2">{v.title}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">{v.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Timeline */}
-      <section className="py-16 md:py-24 bg-background" data-testid="section-timeline">
-        <div className="container mx-auto px-4 md:px-8">
-          <div className="text-center mb-12">
-            <div className="inline-block bg-primary/10 text-primary px-4 py-1 rounded-sm text-sm font-bold uppercase tracking-widest mb-4">Our Journey</div>
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground">30 Years in Thane</h2>
-          </div>
-          <div className="max-w-2xl mx-auto">
-            {milestones.map((m, i) => (
-              <div key={m.year} className="flex gap-6 mb-8 last:mb-0" data-testid={`milestone-${m.year}`}>
-                <div className="flex flex-col items-center">
-                  <div className="bg-primary text-primary-foreground font-bold text-sm px-3 py-1 rounded-sm whitespace-nowrap">{m.year}</div>
-                  {i < milestones.length - 1 && <div className="w-0.5 h-full bg-border mt-2 min-h-8" />}
-                </div>
-                <div className="pb-8">
-                  <p className="text-foreground leading-relaxed">{m.event}</p>
-                </div>
               </div>
             ))}
           </div>
