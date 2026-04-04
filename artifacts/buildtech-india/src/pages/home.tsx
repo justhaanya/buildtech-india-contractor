@@ -1,12 +1,30 @@
 import { Link } from "wouter";
-import { Phone, CheckCircle, Award, Users, Home as HomeIcon, Wrench, Paintbrush, ShieldCheck } from "lucide-react";
+import { Phone, CheckCircle, Award, Users, Home as HomeIcon, Wrench, Paintbrush, ShieldCheck, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+import heroImg from "@assets/IMG-20260404-WA0082_(2)_1775329211684.jpg";
+import aboutImg1 from "@assets/IMG-20260404-WA0068_(3)_1775329211699.jpg";
+import aboutImg2 from "@assets/IMG-20260404-WA0016_(3)_1775329211694.jpg";
+import aboutImg3 from "@assets/IMG-20260404-WA0086_(2)_1775329211685.jpg";
+import aboutImg4 from "@assets/IMG-20260404-WA0088_(3)_1775329211701.jpg";
+
+import svcConstruction from "@assets/IMG-20260404-WA0091_(2)_1775329211713.jpg";
+import svcRenovation from "@assets/IMG-20260404-WA0060_(3)_1775329211688.jpg";
+import svcInterior from "@assets/IMG-20260404-WA0032_(2)_1775329211716.jpg";
+import svcStructural from "@assets/IMG-20260404-WA0089_(3)_1775329211696.jpg";
+
+import recentProject1 from "@assets/IMG-20260404-WA0036_(2)_1775329211676.jpg";
+import recentProject2 from "@assets/IMG-20260404-WA0062_(2)_1775329211679.jpg";
+import recentProject3 from "@assets/IMG-20260404-WA0041_(3)_1775329211692.jpg";
+import recentProject4 from "@assets/IMG-20260404-WA0067_(3)_1775329211705.jpg";
+import recentProject5 from "@assets/IMG-20260404-WA0077_(3)_1775329211707.jpg";
+import recentProject6 from "@assets/IMG-20260404-WA0100_(2)_1775329211715.jpg";
+
 const services = [
-  { icon: HomeIcon, title: "Residential Construction", desc: "New homes, apartments, bungalows built to last." },
-  { icon: Wrench, title: "Renovation & Repair", desc: "Complete structural repairs and home renovation." },
-  { icon: Paintbrush, title: "Interior Finishing", desc: "Tiling, painting, false ceilings, woodwork." },
-  { icon: ShieldCheck, title: "Structural Work", desc: "RCC, waterproofing, drainage and more." },
+  { icon: HomeIcon, title: "Residential Construction", desc: "New homes, apartments, bungalows built to last.", image: svcConstruction },
+  { icon: Wrench, title: "Renovation & Repair", desc: "Complete structural repairs and home renovation.", image: svcRenovation },
+  { icon: Paintbrush, title: "Interior Finishing", desc: "Tiling, painting, false ceilings, woodwork.", image: svcInterior },
+  { icon: ShieldCheck, title: "Structural Work", desc: "RCC, waterproofing, drainage and more.", image: svcStructural },
 ];
 
 const stats = [
@@ -16,43 +34,41 @@ const stats = [
   { value: "1000+", label: "Happy Families" },
 ];
 
+const recentProjects = [
+  { title: "3BHK Apartment Renovation", category: "Renovation", image: recentProject1 },
+  { title: "Modular Kitchen Cabinets", category: "Interior", image: recentProject2 },
+  { title: "Kitchen Renovation", category: "Renovation", image: recentProject3 },
+  { title: "Grey Kitchen Cabinets", category: "Interior", image: recentProject4 },
+  { title: "Wall Tiling Work", category: "Tiling", image: recentProject5 },
+  { title: "Metal Roof & Shed", category: "Construction", image: recentProject6 },
+];
+
 export default function Home() {
   return (
     <div>
-      {/* Hero Section */}
       <section
-        className="relative min-h-[80vh] flex items-center justify-center overflow-hidden"
-        style={{
-          background: "linear-gradient(135deg, hsl(20, 14%, 14%) 0%, hsl(20, 30%, 22%) 60%, hsl(12, 60%, 28%) 100%)",
-        }}
+        className="relative min-h-[85vh] flex items-center justify-center overflow-hidden"
         data-testid="section-hero"
       >
-        {/* Texture overlay */}
-        <div
-          className="absolute inset-0 opacity-10"
-          style={{
-            backgroundImage: `repeating-linear-gradient(
-              45deg,
-              transparent,
-              transparent 10px,
-              rgba(255,255,255,0.05) 10px,
-              rgba(255,255,255,0.05) 20px
-            )`,
-          }}
+        <img
+          src={heroImg}
+          alt="BUILDTECH INDIA - False ceiling with LED lighting"
+          className="absolute inset-0 w-full h-full object-cover"
         />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80" />
 
         <div className="relative z-10 text-center px-4 md:px-8 max-w-4xl mx-auto">
-          <div className="inline-flex items-center gap-2 bg-primary/20 text-primary-foreground px-4 py-2 rounded-sm mb-6 border border-primary/30">
+          <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm text-primary-foreground px-4 py-2 rounded-sm mb-6 border border-white/20">
             <Award className="h-4 w-4 text-primary" />
-            <span className="text-sm font-semibold tracking-wider uppercase text-white/80">30+ Years of Trusted Experience in Thane</span>
+            <span className="text-sm font-semibold tracking-wider uppercase text-white/90">30+ Years of Trusted Experience in Thane</span>
           </div>
 
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight tracking-tight">
+          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight tracking-tight drop-shadow-lg">
             We <span className="text-primary">Build</span> Your<br />
             Dream Into Reality
           </h1>
 
-          <p className="text-lg md:text-xl text-white/70 mb-10 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto leading-relaxed drop-shadow">
             BUILDTECH INDIA CONTRACTOR — Thane's most trusted local contractor. From foundations to finishing, we build with pride, precision, and care.
           </p>
 
@@ -72,7 +88,7 @@ export default function Home() {
               asChild
               size="lg"
               variant="outline"
-              className="text-lg font-bold px-8 py-6 rounded-sm border-white/30 text-white hover:bg-white/10 bg-transparent"
+              className="text-lg font-bold px-8 py-6 rounded-sm border-white/30 text-white hover:bg-white/10 bg-white/5 backdrop-blur-sm"
               data-testid="button-get-quote"
             >
               <Link href="/contact">Get Free Quote</Link>
@@ -81,7 +97,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Stats Bar */}
       <section className="bg-primary py-8 md:py-12" data-testid="section-stats">
         <div className="container mx-auto px-4 md:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
@@ -95,7 +110,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* About Summary */}
       <section className="py-16 md:py-24 bg-background" data-testid="section-about-summary">
         <div className="container mx-auto px-4 md:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -119,33 +133,28 @@ export default function Home() {
                 <Link href="/about">Learn More About Us</Link>
               </Button>
             </div>
-            <div className="grid grid-cols-2 gap-4">
-              <div className="bg-primary/10 rounded-sm p-6 flex flex-col items-center text-center border border-primary/20">
-                <Award className="h-10 w-10 text-primary mb-3" />
-                <div className="font-bold text-lg text-foreground">30+ Years</div>
-                <div className="text-sm text-muted-foreground mt-1">In Business</div>
+            <div className="grid grid-cols-2 gap-3">
+              <div className="space-y-3">
+                <div className="rounded-sm overflow-hidden h-48">
+                  <img src={aboutImg1} alt="Interior design work" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="rounded-sm overflow-hidden h-32">
+                  <img src={aboutImg2} alt="TV unit installation" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
               </div>
-              <div className="bg-muted rounded-sm p-6 flex flex-col items-center text-center">
-                <Users className="h-10 w-10 text-primary mb-3" />
-                <div className="font-bold text-lg text-foreground">Family Values</div>
-                <div className="text-sm text-muted-foreground mt-1">Owner-led Team</div>
-              </div>
-              <div className="bg-muted rounded-sm p-6 flex flex-col items-center text-center">
-                <HomeIcon className="h-10 w-10 text-primary mb-3" />
-                <div className="font-bold text-lg text-foreground">Local Focus</div>
-                <div className="text-sm text-muted-foreground mt-1">Thane & Mumbai</div>
-              </div>
-              <div className="bg-primary/10 rounded-sm p-6 flex flex-col items-center text-center border border-primary/20">
-                <ShieldCheck className="h-10 w-10 text-primary mb-3" />
-                <div className="font-bold text-lg text-foreground">Quality Work</div>
-                <div className="text-sm text-muted-foreground mt-1">Guaranteed</div>
+              <div className="space-y-3 mt-6">
+                <div className="rounded-sm overflow-hidden h-32">
+                  <img src={aboutImg3} alt="False ceiling with chandelier" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="rounded-sm overflow-hidden h-48">
+                  <img src={aboutImg4} alt="Roofing construction work" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Services Preview */}
       <section className="py-16 md:py-24 bg-muted/40" data-testid="section-services-preview">
         <div className="container mx-auto px-4 md:px-8">
           <div className="text-center mb-12">
@@ -154,12 +163,20 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {services.map((service) => (
-              <div key={service.title} className="bg-card border border-border rounded-sm p-6 hover:border-primary/40 hover:shadow-md transition-all group" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
-                <div className="bg-primary/10 w-12 h-12 rounded-sm flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-                  <service.icon className="h-6 w-6 text-primary" />
+              <div key={service.title} className="bg-card border border-border rounded-sm overflow-hidden hover:border-primary/40 hover:shadow-md transition-all group" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+                <div className="relative h-40 overflow-hidden">
+                  <img src={service.image} alt={service.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+                  <div className="absolute bottom-3 left-3">
+                    <div className="bg-primary/90 w-9 h-9 rounded-sm flex items-center justify-center">
+                      <service.icon className="h-5 w-5 text-white" />
+                    </div>
+                  </div>
                 </div>
-                <h3 className="font-bold text-foreground mb-2 text-lg">{service.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">{service.desc}</p>
+                <div className="p-5">
+                  <h3 className="font-bold text-foreground mb-2 text-lg">{service.title}</h3>
+                  <p className="text-muted-foreground text-sm leading-relaxed">{service.desc}</p>
+                </div>
               </div>
             ))}
           </div>
@@ -171,12 +188,50 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Section */}
+      <section className="py-16 md:py-24 bg-background" data-testid="section-recent-projects">
+        <div className="container mx-auto px-4 md:px-8">
+          <div className="flex items-end justify-between mb-12">
+            <div>
+              <div className="inline-block bg-primary/10 text-primary px-4 py-1 rounded-sm text-sm font-bold uppercase tracking-widest mb-4">Our Work</div>
+              <h2 className="text-3xl md:text-4xl font-bold text-foreground">Recent Projects</h2>
+            </div>
+            <Button asChild variant="ghost" className="hidden md:flex text-primary font-bold hover:bg-primary/10">
+              <Link href="/projects">
+                View All Projects
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+            {recentProjects.map((project) => (
+              <Link key={project.title} href="/projects" className="group relative rounded-sm overflow-hidden h-48 md:h-64 block">
+                <img src={project.image} alt={project.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-4">
+                  <span className="text-primary text-xs font-bold uppercase tracking-wider">{project.category}</span>
+                  <h3 className="text-white font-bold text-sm md:text-base mt-1">{project.title}</h3>
+                </div>
+              </Link>
+            ))}
+          </div>
+          <div className="text-center mt-8 md:hidden">
+            <Button asChild variant="outline" className="rounded-sm font-bold border-primary text-primary">
+              <Link href="/projects">View All Projects</Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
       <section
-        className="py-16 md:py-24 text-white relative overflow-hidden"
-        style={{ background: "linear-gradient(135deg, hsl(20, 14%, 14%) 0%, hsl(12, 60%, 28%) 100%)" }}
+        className="relative py-16 md:py-24 text-white overflow-hidden"
         data-testid="section-cta"
       >
+        <img
+          src={aboutImg4}
+          alt="Construction work"
+          className="absolute inset-0 w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-black/75" />
         <div className="container mx-auto px-4 md:px-8 text-center relative z-10">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Start Your Project?</h2>
           <p className="text-white/70 mb-10 text-lg max-w-xl mx-auto">
