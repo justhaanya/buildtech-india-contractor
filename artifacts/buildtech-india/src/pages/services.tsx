@@ -2,6 +2,15 @@ import { Link } from "wouter";
 import { Home, Wrench, Paintbrush, Layers, Droplets, Zap, HardHat, Settings, CheckCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+import imgConstruction from "@assets/IMG-20260404-WA0091_(2)_1775329211713.jpg";
+import imgRenovation from "@assets/IMG-20260404-WA0036_(2)_1775329211676.jpg";
+import imgTiling from "@assets/IMG-20260404-WA0054_(3)_1775329211703.jpg";
+import imgPainting from "@assets/IMG-20260404-WA0090_(2)_1775329211711.jpg";
+import imgWaterproofing from "@assets/IMG-20260404-WA0089_(3)_1775329211696.jpg";
+import imgPlumbing from "@assets/IMG-20260404-WA0073_(3)_1775329211690.jpg";
+import imgElectrical from "@assets/IMG-20260404-WA0032_(2)_1775329211716.jpg";
+import imgCeiling from "@assets/IMG-20260404-WA0082_(2)_1775329211684.jpg";
+
 const services = [
   {
     icon: Home,
@@ -9,6 +18,7 @@ const services = [
     subtitle: "Residential & Commercial",
     desc: "We handle complete construction of new homes, bungalows, and commercial buildings from foundation to roof. Our team manages every phase — design, structure, finishing.",
     points: ["RCC framing & structure", "Brick masonry", "Plastering & flooring", "Roof slab work"],
+    image: imgConstruction,
   },
   {
     icon: Wrench,
@@ -16,6 +26,7 @@ const services = [
     subtitle: "Full Home Overhauls",
     desc: "Transform your existing home with our comprehensive renovation services. From old flats that need a refresh to major structural repairs — we handle it all.",
     points: ["Kitchen & bathroom renovation", "Structural repairs", "Floor re-tiling", "Wall crack repair"],
+    image: imgRenovation,
   },
   {
     icon: Layers,
@@ -23,6 +34,7 @@ const services = [
     subtitle: "Expert Tilers",
     desc: "Precision tile laying for kitchens, bathrooms, living rooms, and exteriors. We work with ceramic, vitrified, marble, and mosaic tiles.",
     points: ["Kitchen tiles", "Bathroom tiles", "Living room flooring", "Outdoor tiling"],
+    image: imgTiling,
   },
   {
     icon: Paintbrush,
@@ -30,6 +42,7 @@ const services = [
     subtitle: "Interior & Exterior",
     desc: "Professional painting services using quality paints. We prepare surfaces properly for a long-lasting, clean finish inside and outside your home.",
     points: ["Interior wall painting", "Exterior painting", "Texture finishes", "Waterproof coating"],
+    image: imgPainting,
   },
   {
     icon: Droplets,
@@ -37,6 +50,7 @@ const services = [
     subtitle: "Terrace & Bathroom Leaks",
     desc: "Stop leaks permanently. We specialize in waterproofing for terraces, bathrooms, sunken slabs, and basements.",
     points: ["Terrace waterproofing", "Bathroom leakage", "Sunken slab repair", "Foundation dampness"],
+    image: imgWaterproofing,
   },
   {
     icon: Settings,
@@ -44,6 +58,7 @@ const services = [
     subtitle: "Complete Plumbing Solutions",
     desc: "Full plumbing installations and repairs — from new pipelines in a fresh build to fixing old plumbing in existing homes.",
     points: ["New pipe installation", "Drain repair", "Sanitary fittings", "Water tank work"],
+    image: imgPlumbing,
   },
   {
     icon: Zap,
@@ -51,6 +66,7 @@ const services = [
     subtitle: "Safe & Certified",
     desc: "Complete home wiring, distribution boards, and light point work done by experienced certified electricians.",
     points: ["Full home wiring", "Distribution boards", "Light & fan points", "Switch & socket work"],
+    image: imgElectrical,
   },
   {
     icon: HardHat,
@@ -58,13 +74,13 @@ const services = [
     subtitle: "Interior Finishing",
     desc: "Stylish false ceiling designs and custom woodwork — wardrobes, kitchen cabinets, and doors that add character to your home.",
     points: ["Gypsum false ceilings", "PVC ceilings", "Wardrobes & cabinets", "Door & window frames"],
+    image: imgCeiling,
   },
 ];
 
 export default function Services() {
   return (
     <div>
-      {/* Header */}
       <section
         className="py-16 md:py-24 text-white relative"
         style={{ background: "linear-gradient(135deg, hsl(20, 14%, 14%) 0%, hsl(12, 60%, 28%) 100%)" }}
@@ -79,41 +95,49 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Services Grid */}
       <section className="py-16 md:py-24 bg-background" data-testid="section-services-grid">
         <div className="container mx-auto px-4 md:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {services.map((service) => (
               <div
                 key={service.title}
-                className="bg-card border border-border rounded-sm p-8 hover:border-primary/40 hover:shadow-lg transition-all group"
+                className="bg-card border border-border rounded-sm overflow-hidden hover:border-primary/40 hover:shadow-lg transition-all group"
                 data-testid={`card-service-${service.title.toLowerCase().replace(/[&\s]+/g, '-')}`}
               >
-                <div className="flex items-start gap-5 mb-5">
-                  <div className="bg-primary/10 w-14 h-14 rounded-sm flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
-                    <service.icon className="h-7 w-7 text-primary" />
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-xl text-foreground">{service.title}</h3>
-                    <span className="text-sm text-primary font-medium">{service.subtitle}</span>
+                <div className="relative h-48 overflow-hidden">
+                  <img
+                    src={service.image}
+                    alt={service.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
+                  <div className="absolute bottom-4 left-5 flex items-center gap-3">
+                    <div className="bg-primary w-10 h-10 rounded-sm flex items-center justify-center">
+                      <service.icon className="h-5 w-5 text-white" />
+                    </div>
+                    <div>
+                      <h3 className="font-bold text-lg text-white leading-tight">{service.title}</h3>
+                      <span className="text-xs text-white/80 font-medium">{service.subtitle}</span>
+                    </div>
                   </div>
                 </div>
-                <p className="text-muted-foreground mb-5 leading-relaxed">{service.desc}</p>
-                <ul className="grid grid-cols-2 gap-2">
-                  {service.points.map((point) => (
-                    <li key={point} className="flex items-center gap-2 text-sm text-foreground">
-                      <CheckCircle className="h-4 w-4 text-primary shrink-0" />
-                      {point}
-                    </li>
-                  ))}
-                </ul>
+                <div className="p-6">
+                  <p className="text-muted-foreground mb-4 leading-relaxed text-sm">{service.desc}</p>
+                  <ul className="grid grid-cols-2 gap-2">
+                    {service.points.map((point) => (
+                      <li key={point} className="flex items-center gap-2 text-sm text-foreground">
+                        <CheckCircle className="h-4 w-4 text-primary shrink-0" />
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Process Section */}
       <section className="py-16 md:py-20 bg-muted/40" data-testid="section-process">
         <div className="container mx-auto px-4 md:px-8">
           <div className="text-center mb-12">
@@ -137,7 +161,6 @@ export default function Services() {
         </div>
       </section>
 
-      {/* CTA */}
       <section
         className="py-16 md:py-20 text-white"
         style={{ background: "linear-gradient(135deg, hsl(20, 14%, 14%) 0%, hsl(12, 60%, 28%) 100%)" }}
