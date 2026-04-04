@@ -3,6 +3,26 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 
+import imgApartmentRenovation from "@assets/IMG-20260404-WA0036_(2)_1775329211676.jpg";
+import imgKitchenCabinetsUpper from "@assets/IMG-20260404-WA0062_(2)_1775329211679.jpg";
+import imgConstructionSite from "@assets/IMG-20260404-WA0078_(2)_1775329211681.jpg";
+import imgFalseCeilingLED from "@assets/IMG-20260404-WA0082_(2)_1775329211684.jpg";
+import imgFalseCeilingChandelier from "@assets/IMG-20260404-WA0086_(2)_1775329211685.jpg";
+import imgModernKitchenCounter from "@assets/IMG-20260404-WA0060_(3)_1775329211688.jpg";
+import imgPlumbingDrainage from "@assets/IMG-20260404-WA0073_(3)_1775329211690.jpg";
+import imgPinkKitchen from "@assets/IMG-20260404-WA0041_(3)_1775329211692.jpg";
+import imgTVUnit from "@assets/IMG-20260404-WA0016_(3)_1775329211694.jpg";
+import imgRoofingBlue from "@assets/IMG-20260404-WA0089_(3)_1775329211696.jpg";
+import imgChevronInterior from "@assets/IMG-20260404-WA0068_(3)_1775329211699.jpg";
+import imgRoofingWorkers from "@assets/IMG-20260404-WA0088_(3)_1775329211701.jpg";
+import imgKitchenCounterTiling from "@assets/IMG-20260404-WA0054_(3)_1775329211703.jpg";
+import imgGreyKitchenCabinets from "@assets/IMG-20260404-WA0067_(3)_1775329211705.jpg";
+import imgWallTiling from "@assets/IMG-20260404-WA0077_(3)_1775329211707.jpg";
+import imgExteriorScaffolding from "@assets/IMG-20260404-WA0090_(2)_1775329211711.jpg";
+import imgBuildingScaffolding from "@assets/IMG-20260404-WA0091_(2)_1775329211713.jpg";
+import imgMetalRoofing from "@assets/IMG-20260404-WA0100_(2)_1775329211715.jpg";
+import imgBlueLEDCeiling from "@assets/IMG-20260404-WA0032_(2)_1775329211716.jpg";
+
 const categories = ["All", "Construction", "Renovation", "Tiling", "Painting", "Interior"];
 
 const projects = [
@@ -11,81 +31,171 @@ const projects = [
     title: "3BHK Apartment Renovation",
     location: "Thane West",
     category: "Renovation",
-    year: "2023",
-    desc: "Complete renovation of a 3BHK flat including new tiling, false ceiling, kitchen and bathroom work.",
-    image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80",
+    year: "2025",
+    desc: "Complete renovation of a 3BHK flat including AC installation, window upgrades, accent walls and modern finishing.",
+    image: imgApartmentRenovation,
   },
   {
     id: 2,
-    title: "New Residential Building",
+    title: "Residential Building Construction",
     location: "Panchganga Road, Thane",
     category: "Construction",
-    year: "2023",
-    desc: "Ground+3 residential building with RCC structure, plastering and complete finishing.",
-    image: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80",
+    year: "2025",
+    desc: "Multi-floor residential building construction with scaffolding, structural work, and exterior finishing.",
+    image: imgBuildingScaffolding,
   },
   {
     id: 3,
-    title: "Modular Kitchen Tiling",
+    title: "Kitchen Counter & Tiling Work",
     location: "Vartak Nagar, Thane",
     category: "Tiling",
-    year: "2024",
-    desc: "Premium vitrified tile work for modern kitchen with dado tiling and anti-skid flooring.",
-    image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80",
+    year: "2025",
+    desc: "Premium marble countertop installation with precision tiling work for modern kitchen setup.",
+    image: imgKitchenCounterTiling,
   },
   {
     id: 4,
-    title: "Office Space Renovation",
+    title: "Living Room Interior Design",
     location: "Ghodbunder Road, Thane",
-    category: "Renovation",
-    year: "2024",
-    desc: "Complete commercial office renovation including gypsum false ceiling, flooring and painting.",
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80",
+    category: "Interior",
+    year: "2025",
+    desc: "Modern living room with chevron partition wall, designer false ceiling with LED profile lighting and spot lights.",
+    image: imgChevronInterior,
   },
   {
     id: 5,
-    title: "Exterior House Painting",
+    title: "Exterior Painting & Scaffolding",
     location: "Majiwada, Thane",
     category: "Painting",
-    year: "2023",
-    desc: "Full exterior painting with weather-resistant coat, including surface preparation and two coats of premium paint.",
-    image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80",
+    year: "2025",
+    desc: "Full exterior painting with proper scaffolding, surface preparation and multi-coat weather-resistant paint.",
+    image: imgExteriorScaffolding,
   },
   {
     id: 6,
-    title: "Bathroom Waterproofing & Tiling",
+    title: "Bathroom & Wall Tiling",
     location: "Naupada, Thane",
     category: "Tiling",
-    year: "2024",
-    desc: "Complete bathroom renovation with waterproofing, new tiles and sanitary fittings.",
-    image: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600&q=80",
+    year: "2025",
+    desc: "Expert wall tiling work with precision cutting and leveling for a clean, durable finish.",
+    image: imgWallTiling,
   },
   {
     id: 7,
-    title: "False Ceiling & Interior Work",
+    title: "False Ceiling with LED Cove Lighting",
     location: "Hiranandani Estate, Thane",
     category: "Interior",
-    year: "2024",
-    desc: "Gypsum false ceiling with LED light design, wall texture and interior painting.",
-    image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80",
+    year: "2025",
+    desc: "Designer false ceiling with warm LED cove lighting, modern chandelier and recessed spot lights.",
+    image: imgFalseCeilingLED,
   },
   {
     id: 8,
-    title: "Residential Complex Construction",
+    title: "Roofing & Sheet Metal Work",
     location: "Thane West",
     category: "Construction",
-    year: "2022",
-    desc: "Multi-floor residential complex from foundation to completion — 24 flats, RCC structure.",
-    image: "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?w=600&q=80",
+    year: "2025",
+    desc: "Blue corrugated sheet roofing installation on steel framework for terrace and top-floor coverage.",
+    image: imgRoofingBlue,
   },
   {
     id: 9,
-    title: "Full Flat Interior Finishing",
+    title: "TV Unit & Wall Panel Installation",
     location: "Kolshet Road, Thane",
     category: "Interior",
-    year: "2023",
-    desc: "Complete interior work for a new 2BHK including wardrobes, tiling, painting and electrical.",
-    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80",
+    year: "2025",
+    desc: "Custom marble-finish TV unit with backlit LED panel, storage drawers and modern design.",
+    image: imgTVUnit,
+  },
+  {
+    id: 10,
+    title: "Modular Kitchen Upper Cabinets",
+    location: "Wagle Estate, Thane",
+    category: "Interior",
+    year: "2025",
+    desc: "Premium modular kitchen upper cabinet installation with frosted glass panels and integrated lighting.",
+    image: imgKitchenCabinetsUpper,
+  },
+  {
+    id: 11,
+    title: "Modern Kitchen Countertop",
+    location: "Kopri, Thane",
+    category: "Renovation",
+    year: "2025",
+    desc: "Complete modular kitchen with quartz countertop, under-cabinet LED lighting and premium finish cabinetry.",
+    image: imgModernKitchenCounter,
+  },
+  {
+    id: 12,
+    title: "Kitchen Renovation - Rose Gold",
+    location: "Majiwada, Thane",
+    category: "Renovation",
+    year: "2025",
+    desc: "Full kitchen renovation with rose-gold cabinets, designer backsplash tiles, chimney and gas stove setup.",
+    image: imgPinkKitchen,
+  },
+  {
+    id: 13,
+    title: "Grey Kitchen Cabinet Installation",
+    location: "Naupada, Thane",
+    category: "Interior",
+    year: "2025",
+    desc: "Sleek grey modular kitchen cabinets with chrome handles, soft-close drawers and tiled backsplash.",
+    image: imgGreyKitchenCabinets,
+  },
+  {
+    id: 14,
+    title: "Structural Roofing Framework",
+    location: "Thane West",
+    category: "Construction",
+    year: "2025",
+    desc: "Steel framework and corrugated sheet roofing installation for terrace protection and waterproofing.",
+    image: imgRoofingWorkers,
+  },
+  {
+    id: 15,
+    title: "Metal Roof & Shed Construction",
+    location: "Panchganga Road, Thane",
+    category: "Construction",
+    year: "2025",
+    desc: "Complete metal roofing and shed structure with steel beams, railing work and sheet installation.",
+    image: imgMetalRoofing,
+  },
+  {
+    id: 16,
+    title: "Building Renovation & Plastering",
+    location: "Thane East",
+    category: "Renovation",
+    year: "2025",
+    desc: "Full building renovation including wall plastering, ceiling repair and surface preparation for finishing.",
+    image: imgConstructionSite,
+  },
+  {
+    id: 17,
+    title: "Plumbing & Drainage Work",
+    location: "Kopri, Thane",
+    category: "Construction",
+    year: "2025",
+    desc: "External plumbing and drainage pipeline installation with proper slope and waterproofing.",
+    image: imgPlumbingDrainage,
+  },
+  {
+    id: 18,
+    title: "False Ceiling with Blue LED Design",
+    location: "Vartak Nagar, Thane",
+    category: "Interior",
+    year: "2025",
+    desc: "Modern false ceiling design with blue LED strip lighting, designer ceiling fans and recessed lights.",
+    image: imgBlueLEDCeiling,
+  },
+  {
+    id: 19,
+    title: "Chandelier & Ceiling Light Installation",
+    location: "Hiranandani Estate, Thane",
+    category: "Interior",
+    year: "2025",
+    desc: "Premium false ceiling with warm cove lighting, designer chandelier and elegant LED accents.",
+    image: imgFalseCeilingChandelier,
   },
 ];
 
@@ -98,7 +208,6 @@ export default function Projects() {
 
   return (
     <div>
-      {/* Header */}
       <section
         className="py-16 md:py-24 text-white"
         style={{ background: "linear-gradient(135deg, hsl(20, 14%, 14%) 0%, hsl(12, 60%, 28%) 100%)" }}
@@ -113,10 +222,8 @@ export default function Projects() {
         </div>
       </section>
 
-      {/* Gallery */}
       <section className="py-16 md:py-24 bg-background" data-testid="section-gallery">
         <div className="container mx-auto px-4 md:px-8">
-          {/* Category Filter */}
           <div className="flex flex-wrap gap-3 justify-center mb-10" data-testid="filter-categories">
             {categories.map((cat) => (
               <button
@@ -134,7 +241,6 @@ export default function Projects() {
             ))}
           </div>
 
-          {/* Projects Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {filtered.map((project) => (
               <div
@@ -173,7 +279,6 @@ export default function Projects() {
         </div>
       </section>
 
-      {/* CTA */}
       <section
         className="py-16 md:py-20 text-white"
         style={{ background: "linear-gradient(135deg, hsl(20, 14%, 14%) 0%, hsl(12, 60%, 28%) 100%)" }}
