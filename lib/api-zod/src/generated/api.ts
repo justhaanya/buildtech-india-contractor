@@ -14,3 +14,46 @@ import * as zod from "zod";
 export const HealthCheckResponse = zod.object({
   status: zod.string(),
 });
+
+/**
+ * Store a contact form submission
+ * @summary Submit contact form
+ */
+export const submitContactBodyNameMax = 100;
+
+export const submitContactBodyPhoneMin = 6;
+export const submitContactBodyPhoneMax = 20;
+
+export const submitContactBodyEmailMax = 255;
+
+export const submitContactBodyMessageMax = 2000;
+
+export const submitContactBodyServiceMax = 100;
+
+export const SubmitContactBody = zod.object({
+  name: zod.string().min(1).max(submitContactBodyNameMax),
+  phone: zod
+    .string()
+    .min(submitContactBodyPhoneMin)
+    .max(submitContactBodyPhoneMax),
+  email: zod.string().max(submitContactBodyEmailMax).optional(),
+  message: zod.string().min(1).max(submitContactBodyMessageMax),
+  service: zod.string().max(submitContactBodyServiceMax).optional(),
+});
+
+/**
+ * Get all contact form submissions
+ * @summary List contact submissions
+ */
+export const ListContactSubmissionsResponseItem = zod.object({
+  id: zod.number(),
+  name: zod.string(),
+  phone: zod.string(),
+  email: zod.string().nullish(),
+  message: zod.string(),
+  service: zod.string().nullish(),
+  createdAt: zod.coerce.date(),
+});
+export const ListContactSubmissionsResponse = zod.array(
+  ListContactSubmissionsResponseItem,
+);

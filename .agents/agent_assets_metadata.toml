@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "b6JVDVaIGX3m6fNy5kCoi"
+uri = "file://artifacts/buildtech-india/public/hero.png"
+type = "image"
+title = "Hero construction site"
+
+[[generated]]
+id = "HURWb1eSA49xBxX2qiTnM"
+uri = "file://artifacts/buildtech-india/public/project-1.png"
+type = "image"
+title = "Apartment building in Mumbai"
+
+[[generated]]
+id = "A-v-LWB1QcFHaSVukzUQL"
+uri = "file://artifacts/buildtech-india/public/project-2.png"
+type = "image"
+title = "Tiled living room floor"
+
+[[generated]]
+id = "sRxM_c2SDL8BE4WGt_C30"
+uri = "file://artifacts/buildtech-india/public/project-3.png"
+type = "image"
+title = "Painted interior walls"
+
+[[generated]]
+id = "DWHxY08UfN57TzTKvUar1"
+uri = "file://artifacts/buildtech-india/public/project-4.png"
+type = "image"
+title = "Renovated bungalow"
+
+[[generated]]
+id = "BOfjOXCMqO94ytg8tZvqF"
+uri = "file://artifacts/buildtech-india/public/project-5.png"
+type = "image"
+title = "Structural repair work"
+
+[[generated]]
+id = "yEsrDIwq8qpYE07EgvphP"
+uri = "file://artifacts/buildtech-india/public/about.png"
+type = "image"
+title = "Contractor on site"
