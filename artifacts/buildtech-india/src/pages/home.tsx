@@ -56,7 +56,7 @@ export default function Home() {
           className="absolute inset-0 w-full h-full"
           style={{ objectFit: "cover", objectPosition: "center center" }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80" />
+        <div className="absolute inset-0" style={{ background: "rgba(10, 37, 64, 0.6)" }} />
 
         <div className="relative z-10 text-center px-4 md:px-8 max-w-4xl mx-auto py-8 md:py-0">
           <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm text-primary-foreground px-4 py-2 rounded-sm mb-6 border border-white/20">
