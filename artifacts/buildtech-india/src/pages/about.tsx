@@ -144,7 +144,7 @@ export default function About() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="bg-primary text-white rounded-sm p-5 text-center">
                   <span className="text-2xl md:text-3xl font-bold block"><AnimatedCounter target={30} suffix="+" /></span>
-                  <span className="text-xs font-bold text-white mt-1 block">Years in Thane</span>
+                  <span className="text-xs font-bold text-white mt-1 block">Years</span>
                 </div>
                 <div className="border border-border rounded-sm p-5 text-center">
                   <span className="text-2xl md:text-3xl font-bold text-foreground block"><AnimatedCounter target={500} suffix="+" /></span>
