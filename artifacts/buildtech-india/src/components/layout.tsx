@@ -1,11 +1,9 @@
 import { Link, useLocation } from "wouter";
-import { Phone, Menu, X, Hammer } from "lucide-react";
-import { useState } from "react";
+import { Phone, Hammer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const [location] = useLocation();
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const navLinks = [
     { href: "/", label: "Home" },
@@ -37,64 +35,33 @@ export function Layout({ children }: { children: React.ReactNode }) {
       {/* Main Navbar */}
       <header className="sticky top-0 z-40 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container mx-auto px-4 md:px-8 h-20 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="bg-primary p-2 rounded-sm text-primary-foreground">
-              <Hammer className="h-6 w-6" />
+          <Link href="/" className="flex items-center gap-2 shrink-0">
+            <div className="bg-primary p-1.5 md:p-2 rounded-sm text-primary-foreground">
+              <Hammer className="h-5 w-5 md:h-6 md:w-6" />
             </div>
             <div className="flex flex-col">
-              <span className="font-bold text-xl md:text-2xl leading-none text-foreground tracking-tight">BUILDTECH INDIA</span>
-              <span className="text-xs font-medium text-muted-foreground uppercase tracking-widest">Contractor</span>
+              <span className="font-bold text-base md:text-2xl leading-none text-foreground tracking-tight">BUILDTECH INDIA</span>
+              <span className="text-[9px] md:text-xs font-medium text-muted-foreground uppercase tracking-widest">Contractor</span>
             </div>
           </Link>
 
-          {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="flex items-center gap-3 md:gap-8 overflow-x-auto scrollbar-hide">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-sm font-medium transition-colors hover:text-primary ${
+                className={`text-xs md:text-sm font-medium transition-colors hover:text-primary whitespace-nowrap ${
                   location === link.href ? "text-primary" : "text-muted-foreground"
                 }`}
               >
                 {link.label}
               </Link>
             ))}
-            <Button asChild size="lg" className="font-bold tracking-wide rounded-sm shadow-md">
+            <Button asChild size="sm" className="font-bold tracking-wide rounded-sm shadow-md whitespace-nowrap text-xs md:text-sm md:size-lg px-3 md:px-6 py-2 md:py-3">
               <Link href="/contact">Get a Quote</Link>
             </Button>
           </nav>
-
-          {/* Mobile Menu Toggle */}
-          <button
-            className="md:hidden p-2 text-foreground"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            aria-label="Toggle menu"
-          >
-            {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
         </div>
-
-        {/* Mobile Nav */}
-        {isMobileMenuOpen && (
-          <div className="md:hidden border-t border-border bg-background p-4 flex flex-col gap-4 shadow-lg absolute w-full left-0">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={`text-lg font-medium p-2 rounded-md ${
-                  location === link.href ? "bg-primary/10 text-primary" : "text-foreground hover:bg-muted"
-                }`}
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                {link.label}
-              </Link>
-            ))}
-            <Button asChild size="lg" className="w-full mt-2 font-bold rounded-sm">
-              <Link href="/contact" onClick={() => setIsMobileMenuOpen(false)}>Get a Quote</Link>
-            </Button>
-          </div>
-        )}
       </header>
 
       <main className="flex-1">
