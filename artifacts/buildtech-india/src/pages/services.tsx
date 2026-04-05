@@ -88,7 +88,7 @@ export default function Services() {
         data-full-width
       >
         <div className="container mx-auto px-4 md:px-8 text-center">
-          <div className="inline-block bg-primary/20 text-white px-4 py-1 rounded-sm text-sm font-bold uppercase tracking-widest mb-4 border border-primary/30">Our Services</div>
+          <div className="inline-block bg-primary/20 text-white px-4 py-1 rounded-lg text-sm font-bold uppercase tracking-widest mb-4 border border-primary/30">Our Services</div>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">What We Build & Fix</h1>
           <p className="text-white/70 text-lg max-w-2xl mx-auto">
             From the foundation to the last coat of paint — we are your complete construction partner in Thane.
@@ -102,7 +102,7 @@ export default function Services() {
             {services.map((service) => (
               <div
                 key={service.title}
-                className="bg-card border border-border rounded-sm overflow-hidden hover:border-primary/40 hover:shadow-lg transition-all group"
+                className="bg-card border border-border rounded-lg overflow-hidden hover:border-primary/40 hover:shadow-lg transition-all group"
                 data-testid={`card-service-${service.title.toLowerCase().replace(/[&\s]+/g, '-')}`}
               >
                 <div className="relative h-48 overflow-hidden">
@@ -113,7 +113,7 @@ export default function Services() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
                   <div className="absolute bottom-4 left-5 flex items-center gap-3">
-                    <div className="bg-primary w-10 h-10 rounded-sm flex items-center justify-center">
+                    <div className="bg-primary w-10 h-10 rounded-lg flex items-center justify-center">
                       <service.icon className="h-5 w-5 text-white" />
                     </div>
                     <div>
@@ -142,7 +142,7 @@ export default function Services() {
       <section className="py-16 md:py-20 bg-muted/40" data-testid="section-process">
         <div className="container mx-auto px-4 md:px-8">
           <div className="text-center mb-12">
-            <div className="inline-block bg-primary/10 text-primary px-4 py-1 rounded-sm text-sm font-bold uppercase tracking-widest mb-4">How It Works</div>
+            <div className="inline-block bg-primary/10 text-primary px-4 py-1 rounded-lg text-sm font-bold uppercase tracking-widest mb-4">How It Works</div>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground">Our Simple Process</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
@@ -174,13 +174,13 @@ export default function Services() {
             Call us directly or fill out the contact form. We'll get back to you with a free estimate.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button asChild size="lg" className="text-lg font-bold px-8 py-6 rounded-sm bg-primary hover:bg-primary/90" data-testid="button-call-services">
+            <Button asChild size="lg" className="text-lg font-bold px-8 py-6 rounded-lg bg-primary hover:bg-primary/90" data-testid="button-call-services">
               <a href="tel:9833717707">
                 <Phone className="mr-2 h-5 w-5" />
                 Call: 98337 17707
               </a>
             </Button>
-            <Button asChild size="lg" variant="outline" className="text-lg font-bold px-8 py-6 rounded-sm border-white/30 text-white hover:bg-white/10 bg-transparent" data-testid="button-quote-services">
+            <Button asChild size="lg" variant="outline" className="text-lg font-bold px-8 py-6 rounded-lg border-white/30 text-white hover:bg-white/10 bg-transparent" data-testid="button-quote-services">
               <Link href="/contact">Get a Free Quote</Link>
             </Button>
           </div>

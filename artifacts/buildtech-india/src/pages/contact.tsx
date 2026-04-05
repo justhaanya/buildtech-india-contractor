@@ -111,7 +111,7 @@ export default function Contact() {
           ref={header.ref}
           className={`container mx-auto px-4 md:px-8 text-center relative z-10 transition-all duration-700 ${header.visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
         >
-          <div className="inline-block bg-primary/20 text-white px-4 py-1 rounded-sm text-sm font-bold uppercase tracking-widest mb-4 border border-primary/30">Contact Us</div>
+          <div className="inline-block bg-primary/20 text-white px-4 py-1 rounded-lg text-sm font-bold uppercase tracking-widest mb-4 border border-primary/30">Contact Us</div>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Get in Touch</h1>
           <p className="text-white/70 text-lg max-w-2xl mx-auto mb-10">
             Ready to start your project? Call us, WhatsApp us, or fill in the form below. We'll respond quickly.
@@ -119,7 +119,7 @@ export default function Contact() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <a
               href="tel:9833717707"
-              className="flex items-center gap-3 bg-white text-primary font-bold px-8 py-4 rounded-sm text-lg hover:bg-white/90 transition-all hover:scale-105 shadow-lg"
+              className="flex items-center gap-3 bg-white text-primary font-bold px-8 py-4 rounded-lg text-lg hover:bg-white/90 transition-all hover:scale-105 shadow-lg"
               data-testid="button-call-primary"
             >
               <Phone className="h-5 w-5" />
@@ -127,7 +127,7 @@ export default function Contact() {
             </a>
             <a
               href="tel:8652311123"
-              className="flex items-center gap-3 bg-white/10 text-white font-bold px-8 py-4 rounded-sm text-lg hover:bg-white/20 transition-all border border-white/20"
+              className="flex items-center gap-3 bg-white/10 text-white font-bold px-8 py-4 rounded-lg text-lg hover:bg-white/20 transition-all border border-white/20"
               data-testid="button-call-secondary"
             >
               <Phone className="h-5 w-5" />
@@ -137,7 +137,7 @@ export default function Contact() {
               href="https://wa.me/919833717707"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-3 bg-green-500 text-white font-bold px-8 py-4 rounded-sm text-lg hover:bg-green-600 transition-all hover:scale-105 shadow-lg"
+              className="flex items-center gap-3 bg-green-500 text-white font-bold px-8 py-4 rounded-lg text-lg hover:bg-green-600 transition-all hover:scale-105 shadow-lg"
               data-testid="button-whatsapp-contact"
             >
               <MessageCircle className="h-5 w-5" />
@@ -154,7 +154,7 @@ export default function Contact() {
               ref={formSection.ref}
               className={`lg:col-span-3 transition-all duration-700 ${formSection.visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
             >
-              <div className="bg-card border border-border rounded-sm p-6 md:p-10 shadow-sm">
+              <div className="bg-card border border-border rounded-lg p-6 md:p-10 shadow-sm">
                 <div className="flex items-center gap-3 mb-2">
                   <div className="bg-primary/10 rounded-full p-2">
                     <Send className="h-5 w-5 text-primary" />
@@ -256,7 +256,7 @@ export default function Contact() {
                     <Button
                       type="submit"
                       size="lg"
-                      className="w-full font-bold text-lg py-6 rounded-sm group"
+                      className="w-full font-bold text-lg py-6 rounded-lg group"
                       disabled={submitContact.isPending}
                       data-testid="button-submit-contact"
                     >
@@ -276,7 +276,7 @@ export default function Contact() {
               ref={infoSection.ref}
               className={`lg:col-span-2 space-y-4 transition-all duration-700 delay-200 ${infoSection.visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
             >
-              <div className="flex items-start gap-4 bg-card border border-border rounded-sm p-5 hover:border-primary/30 hover:shadow-sm transition-all" data-testid="info-address">
+              <div className="flex items-start gap-4 bg-card border border-border rounded-lg p-5 hover:border-primary/30 hover:shadow-sm transition-all" data-testid="info-address">
                 <div className="bg-primary/10 rounded-full p-3 shrink-0">
                   <MapPin className="h-5 w-5 text-primary" />
                 </div>
@@ -290,7 +290,7 @@ export default function Contact() {
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 bg-card border border-border rounded-sm p-5 hover:border-primary/30 hover:shadow-sm transition-all" data-testid="info-phone">
+              <div className="flex items-start gap-4 bg-card border border-border rounded-lg p-5 hover:border-primary/30 hover:shadow-sm transition-all" data-testid="info-phone">
                 <div className="bg-primary/10 rounded-full p-3 shrink-0">
                   <Phone className="h-5 w-5 text-primary" />
                 </div>
@@ -301,7 +301,7 @@ export default function Contact() {
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 bg-card border border-border rounded-sm p-5 hover:border-green-300 hover:shadow-sm transition-all" data-testid="info-whatsapp">
+              <div className="flex items-start gap-4 bg-card border border-border rounded-lg p-5 hover:border-green-300 hover:shadow-sm transition-all" data-testid="info-whatsapp">
                 <div className="bg-green-50 rounded-full p-3 shrink-0">
                   <MessageCircle className="h-5 w-5 text-green-600" />
                 </div>
@@ -318,7 +318,7 @@ export default function Contact() {
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 bg-card border border-border rounded-sm p-5 hover:border-primary/30 hover:shadow-sm transition-all" data-testid="info-hours">
+              <div className="flex items-start gap-4 bg-card border border-border rounded-lg p-5 hover:border-primary/30 hover:shadow-sm transition-all" data-testid="info-hours">
                 <div className="bg-primary/10 rounded-full p-3 shrink-0">
                   <Clock className="h-5 w-5 text-primary" />
                 </div>
@@ -333,7 +333,7 @@ export default function Contact() {
 
               <div
                 ref={mapSection.ref}
-                className={`rounded-sm overflow-hidden border border-border transition-all duration-700 delay-300 ${mapSection.visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
+                className={`rounded-lg overflow-hidden border border-border transition-all duration-700 delay-300 ${mapSection.visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
               >
                 <iframe
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3767.5!2d72.9637!3d19.2183!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b90c5f000001%3A0x1234567890abcdef!2sPanchganga%20Road%2C%20Thane%20West%2C%20Thane%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"

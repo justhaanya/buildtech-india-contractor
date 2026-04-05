@@ -116,7 +116,7 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="inline-block bg-primary/10 text-primary px-4 py-1 rounded-sm text-sm font-bold uppercase tracking-widest mb-4">About Us</div>
+              <div className="inline-block bg-primary/10 text-primary px-4 py-1 rounded-lg text-sm font-bold uppercase tracking-widest mb-4">About Us</div>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6 leading-tight">
                 Built on Trust,<br />Shaped by Experience
               </h2>
@@ -131,24 +131,24 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Button asChild className="rounded-sm font-bold px-8" size="lg" data-testid="button-learn-more">
+              <Button asChild className="rounded-lg font-bold px-8" size="lg" data-testid="button-learn-more">
                 <Link href="/about">Learn More About Us</Link>
               </Button>
             </div>
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-3">
-                <div className="rounded-sm overflow-hidden h-48">
+                <div className="rounded-lg overflow-hidden h-48">
                   <img src={aboutImg1} alt="Interior design work" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="rounded-sm overflow-hidden h-32">
+                <div className="rounded-lg overflow-hidden h-32">
                   <img src={aboutImg2} alt="TV unit installation" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>
               <div className="space-y-3 mt-6">
-                <div className="rounded-sm overflow-hidden h-32">
+                <div className="rounded-lg overflow-hidden h-32">
                   <img src={aboutImg3} alt="False ceiling with chandelier" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="rounded-sm overflow-hidden h-48">
+                <div className="rounded-lg overflow-hidden h-48">
                   <img src={aboutImg4} alt="Roofing construction work" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>
@@ -160,17 +160,17 @@ export default function Home() {
       <section className="py-16 md:py-24 bg-muted/40" data-testid="section-services-preview">
         <div className="container mx-auto px-4 md:px-8">
           <div className="text-center mb-12">
-            <div className="inline-block bg-primary/10 text-primary px-4 py-1 rounded-sm text-sm font-bold uppercase tracking-widest mb-4">Our Services</div>
+            <div className="inline-block bg-primary/10 text-primary px-4 py-1 rounded-lg text-sm font-bold uppercase tracking-widest mb-4">Our Services</div>
             <h2 className="text-3xl md:text-4xl font-bold text-foreground">What We Build & Fix</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {services.map((service) => (
-              <div key={service.title} className="bg-card border border-border rounded-sm overflow-hidden hover:border-primary/40 hover:shadow-md transition-all group" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
+              <div key={service.title} className="bg-card border border-border rounded-lg overflow-hidden hover:border-primary/40 hover:shadow-md transition-all group" data-testid={`card-service-${service.title.toLowerCase().replace(/\s+/g, '-')}`}>
                 <div className="relative h-40 overflow-hidden">
                   <img src={service.image} alt={service.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
                   <div className="absolute bottom-3 left-3">
-                    <div className="bg-primary/90 w-9 h-9 rounded-sm flex items-center justify-center">
+                    <div className="bg-primary/90 w-9 h-9 rounded-lg flex items-center justify-center">
                       <service.icon className="h-5 w-5 text-white" />
                     </div>
                   </div>
@@ -183,7 +183,7 @@ export default function Home() {
             ))}
           </div>
           <div className="text-center mt-10">
-            <Button asChild variant="outline" size="lg" className="rounded-sm font-bold border-primary text-primary hover:bg-primary hover:text-primary-foreground" data-testid="button-all-services">
+            <Button asChild variant="outline" size="lg" className="rounded-lg font-bold border-primary text-primary hover:bg-primary hover:text-primary-foreground" data-testid="button-all-services">
               <Link href="/services">View All Services</Link>
             </Button>
           </div>
@@ -194,7 +194,7 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-8">
           <div className="flex items-end justify-between mb-12">
             <div>
-              <div className="inline-block bg-primary/10 text-primary px-4 py-1 rounded-sm text-sm font-bold uppercase tracking-widest mb-4">Our Work</div>
+              <div className="inline-block bg-primary/10 text-primary px-4 py-1 rounded-lg text-sm font-bold uppercase tracking-widest mb-4">Our Work</div>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground">Recent Projects</h2>
             </div>
             <Button asChild variant="ghost" className="hidden md:flex text-primary font-bold hover:bg-primary/10">
@@ -206,7 +206,7 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {recentProjects.map((project) => (
-              <Link key={project.title} href="/projects" className="group relative rounded-sm overflow-hidden h-48 md:h-64 block">
+              <Link key={project.title} href="/projects" className="group relative rounded-lg overflow-hidden h-48 md:h-64 block">
                 <img src={project.image} alt={project.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-4">
@@ -217,7 +217,7 @@ export default function Home() {
             ))}
           </div>
           <div className="text-center mt-8 md:hidden">
-            <Button asChild variant="outline" className="rounded-sm font-bold border-primary text-primary">
+            <Button asChild variant="outline" className="rounded-lg font-bold border-primary text-primary">
               <Link href="/projects">View All Projects</Link>
             </Button>
           </div>
@@ -241,13 +241,13 @@ export default function Home() {
             Call us today or send a message. We respond quickly and provide free estimates for all work in Thane.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button asChild size="lg" className="text-lg font-bold px-8 py-6 rounded-sm bg-primary hover:bg-primary/90 shadow-lg" data-testid="button-call-cta">
+            <Button asChild size="lg" className="text-lg font-bold px-8 py-6 rounded-lg bg-primary hover:bg-primary/90 shadow-lg" data-testid="button-call-cta">
               <a href="tel:9833717707">
                 <Phone className="mr-2 h-5 w-5" />
                 Call: 98337 17707
               </a>
             </Button>
-            <Button asChild size="lg" variant="outline" className="text-lg font-bold px-8 py-6 rounded-sm border-white/30 text-white hover:bg-white/10 bg-transparent" data-testid="button-contact-cta">
+            <Button asChild size="lg" variant="outline" className="text-lg font-bold px-8 py-6 rounded-lg border-white/30 text-white hover:bg-white/10 bg-transparent" data-testid="button-contact-cta">
               <Link href="/contact">Send a Message</Link>
             </Button>
           </div>

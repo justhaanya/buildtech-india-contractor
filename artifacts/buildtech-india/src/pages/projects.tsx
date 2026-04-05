@@ -215,7 +215,7 @@ export default function Projects() {
         data-full-width
       >
         <div className="container mx-auto px-4 md:px-8 text-center">
-          <div className="inline-block bg-primary/20 text-white px-4 py-1 rounded-sm text-sm font-bold uppercase tracking-widest mb-4 border border-primary/30">Our Work</div>
+          <div className="inline-block bg-primary/20 text-white px-4 py-1 rounded-lg text-sm font-bold uppercase tracking-widest mb-4 border border-primary/30">Our Work</div>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Projects We've Completed</h1>
           <p className="text-white/70 text-lg max-w-2xl mx-auto">
             Over 500 projects across Thane. Each one built with care, completed on time, and backed by our word.
@@ -230,7 +230,7 @@ export default function Projects() {
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`px-5 py-2 rounded-sm text-sm font-bold border transition-all ${
+                className={`px-5 py-2 rounded-lg text-sm font-bold border transition-all ${
                   activeCategory === cat
                     ? "bg-primary text-primary-foreground border-primary"
                     : "bg-card text-foreground border-border hover:border-primary/50 hover:text-primary"
@@ -246,7 +246,7 @@ export default function Projects() {
             {filtered.map((project) => (
               <div
                 key={project.id}
-                className="bg-card border border-border rounded-sm overflow-hidden hover:shadow-lg hover:border-primary/30 transition-all group"
+                className="bg-card border border-border rounded-lg overflow-hidden hover:shadow-lg hover:border-primary/30 transition-all group"
                 data-testid={`card-project-${project.id}`}
               >
                 <div className="relative overflow-hidden h-48">
@@ -256,10 +256,10 @@ export default function Projects() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
-                  <div className="absolute top-3 left-3 bg-primary text-primary-foreground text-xs font-bold px-2 py-1 rounded-sm">
+                  <div className="absolute top-3 left-3 bg-primary text-primary-foreground text-xs font-bold px-2 py-1 rounded-lg">
                     {project.category}
                   </div>
-                  <div className="absolute top-3 right-3 bg-black/60 text-white text-xs px-2 py-1 rounded-sm">
+                  <div className="absolute top-3 right-3 bg-black/60 text-white text-xs px-2 py-1 rounded-lg">
                     {project.year}
                   </div>
                 </div>
@@ -292,13 +292,13 @@ export default function Projects() {
             Call us and we'll show you more photos and projects similar to what you need.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button asChild size="lg" className="text-lg font-bold px-8 py-6 rounded-sm bg-primary hover:bg-primary/90" data-testid="button-call-projects">
+            <Button asChild size="lg" className="text-lg font-bold px-8 py-6 rounded-lg bg-primary hover:bg-primary/90" data-testid="button-call-projects">
               <a href="tel:9833717707">
                 <Phone className="mr-2 h-5 w-5" />
                 Call: 98337 17707
               </a>
             </Button>
-            <Button asChild size="lg" variant="outline" className="text-lg font-bold px-8 py-6 rounded-sm border-white/30 text-white hover:bg-white/10 bg-transparent" data-testid="button-quote-projects">
+            <Button asChild size="lg" variant="outline" className="text-lg font-bold px-8 py-6 rounded-lg border-white/30 text-white hover:bg-white/10 bg-transparent" data-testid="button-quote-projects">
               <Link href="/contact">Request a Quote</Link>
             </Button>
           </div>
