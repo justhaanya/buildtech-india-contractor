@@ -91,6 +91,7 @@ export default function About() {
         className="py-16 md:py-24 text-white relative"
         style={{ background: "linear-gradient(135deg, hsl(20, 14%, 14%) 0%, hsl(20, 30%, 22%) 100%)" }}
         data-testid="section-about-header"
+        data-full-width
       >
         <div
           ref={header.ref}

@@ -49,6 +49,7 @@ export default function Home() {
       <section
         className="relative min-h-[60vh] md:min-h-[85vh] flex items-center justify-center overflow-hidden"
         data-testid="section-hero"
+        data-full-width
       >
         <img
           src={heroImg}
@@ -98,7 +99,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-primary py-8 md:py-12" data-testid="section-stats">
+      <section className="bg-primary py-8 md:py-12" data-testid="section-stats" data-full-width>
         <div className="container mx-auto px-4 md:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             {stats.map((stat) => (
@@ -226,6 +227,7 @@ export default function Home() {
       <section
         className="relative py-16 md:py-24 text-white overflow-hidden"
         data-testid="section-cta"
+        data-full-width
       >
         <img
           src={aboutImg4}

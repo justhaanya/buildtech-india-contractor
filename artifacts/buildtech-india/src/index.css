@@ -178,6 +178,16 @@
   }
 }
 
+section:not([data-full-width]) {
+  padding: 60px 20px;
+}
+
+@media (min-width: 768px) {
+  section:not([data-full-width]) {
+    padding: 80px 40px;
+  }
+}
+
 .scrollbar-hide {
   -ms-overflow-style: none;
   scrollbar-width: none;

@@ -212,6 +212,7 @@ export default function Projects() {
         className="py-16 md:py-24 text-white"
         style={{ background: "linear-gradient(135deg, hsl(20, 14%, 14%) 0%, hsl(12, 60%, 28%) 100%)" }}
         data-testid="section-projects-header"
+        data-full-width
       >
         <div className="container mx-auto px-4 md:px-8 text-center">
           <div className="inline-block bg-primary/20 text-white px-4 py-1 rounded-sm text-sm font-bold uppercase tracking-widest mb-4 border border-primary/30">Our Work</div>
@@ -283,6 +284,7 @@ export default function Projects() {
         className="py-16 md:py-20 text-white"
         style={{ background: "linear-gradient(135deg, hsl(20, 14%, 14%) 0%, hsl(12, 60%, 28%) 100%)" }}
         data-testid="section-projects-cta"
+        data-full-width
       >
         <div className="container mx-auto px-4 md:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Want to See More of Our Work?</h2>
