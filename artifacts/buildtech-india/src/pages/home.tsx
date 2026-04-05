@@ -47,28 +47,28 @@ export default function Home() {
   return (
     <div>
       <section
-        className="relative min-h-[85vh] flex items-center justify-center overflow-hidden"
+        className="relative min-h-[60vh] md:min-h-[85vh] flex items-center justify-center overflow-hidden"
         data-testid="section-hero"
       >
         <img
           src={heroImg}
           alt="BUILDTECH INDIA - False ceiling with LED lighting"
-          className="absolute inset-0 w-full h-full object-cover"
+          className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80" />
 
-        <div className="relative z-10 text-center px-4 md:px-8 max-w-4xl mx-auto">
+        <div className="relative z-10 text-center px-4 md:px-8 max-w-4xl mx-auto py-8 md:py-0">
           <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm text-primary-foreground px-4 py-2 rounded-sm mb-6 border border-white/20">
             <Award className="h-4 w-4 text-primary" />
             <span className="text-sm font-semibold tracking-wider uppercase text-white/90">30+ Years of Trusted Experience in Thane</span>
           </div>
 
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight tracking-tight drop-shadow-lg">
+          <h1 className="text-3xl md:text-6xl font-bold text-white mb-4 md:mb-6 leading-tight tracking-tight drop-shadow-lg">
             We <span className="text-primary">Build</span> Your<br />
             Dream Into Reality
           </h1>
 
-          <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl mx-auto leading-relaxed drop-shadow">
+          <p className="text-base md:text-xl text-white/80 mb-6 md:mb-10 max-w-2xl mx-auto leading-relaxed drop-shadow">
             BUILDTECH INDIA CONTRACTOR — Thane's most trusted local contractor. From foundations to finishing, we build with pride, precision, and care.
           </p>
 
