@@ -133,28 +133,30 @@ export default function About() {
             </div>
             <div
               ref={quote.ref}
-              className={`space-y-8 transition-all duration-700 delay-200 ${quote.visible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-8"}`}
+              className={`space-y-6 transition-all duration-700 delay-200 ${quote.visible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-8"}`}
             >
               <div className="relative pl-6 border-l-2 border-primary/40">
                 <blockquote className="text-lg text-foreground/80 italic leading-relaxed">
                   "Every wall I build, every floor I tile — I do it as if it is my own home. That is my promise."
                 </blockquote>
-                <p className="mt-3 text-sm font-semibold text-primary tracking-wide">SAYYED ASLAM, FOUNDER</p>
+                <p className="mt-3 text-sm font-semibold text-primary tracking-wide">— Sayyed Aslam, Founder</p>
               </div>
-              <div className="flex items-center gap-8 flex-wrap">
-                <div className="flex items-baseline gap-1.5">
-                  <span className="text-3xl font-bold text-primary"><AnimatedCounter target={30} suffix="+" /></span>
-                  <span className="text-xs text-muted-foreground uppercase tracking-wider">Years</span>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="bg-primary text-white rounded-sm p-5 text-center">
+                  <span className="text-3xl md:text-4xl font-bold block"><AnimatedCounter target={30} suffix="+" /></span>
+                  <span className="text-sm text-white/80 mt-1 block">Years in Thane</span>
                 </div>
-                <div className="w-px h-8 bg-border" />
-                <div className="flex items-baseline gap-1.5">
-                  <span className="text-3xl font-bold text-foreground"><AnimatedCounter target={500} suffix="+" /></span>
-                  <span className="text-xs text-muted-foreground uppercase tracking-wider">Projects</span>
+                <div className="border border-border rounded-sm p-5 text-center">
+                  <span className="text-3xl md:text-4xl font-bold text-foreground block"><AnimatedCounter target={500} suffix="+" /></span>
+                  <span className="text-sm text-muted-foreground mt-1 block">Projects Done</span>
                 </div>
-                <div className="w-px h-8 bg-border" />
-                <div className="flex items-baseline gap-1.5">
-                  <span className="text-3xl font-bold text-foreground"><AnimatedCounter target={1000} suffix="+" /></span>
-                  <span className="text-xs text-muted-foreground uppercase tracking-wider">Families</span>
+                <div className="border border-border rounded-sm p-5 text-center">
+                  <span className="text-3xl md:text-4xl font-bold text-foreground block"><AnimatedCounter target={1000} suffix="+" /></span>
+                  <span className="text-sm text-muted-foreground mt-1 block">Happy Families</span>
+                </div>
+                <div className="bg-primary text-white rounded-sm p-5 text-center">
+                  <span className="text-3xl md:text-4xl font-bold block">100%</span>
+                  <span className="text-sm text-white/80 mt-1 block">Client Satisfaction</span>
                 </div>
               </div>
             </div>
