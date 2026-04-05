@@ -53,7 +53,8 @@ export default function Home() {
         <img
           src={heroImg}
           alt="BUILDTECH INDIA - False ceiling with LED lighting"
-          className="absolute inset-0 w-full h-full object-cover object-center"
+          className="absolute inset-0 w-full h-full"
+          style={{ objectFit: "cover", objectPosition: "center center" }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80" />
 
