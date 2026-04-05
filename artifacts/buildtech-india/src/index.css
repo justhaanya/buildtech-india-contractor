@@ -61,7 +61,7 @@
 }
 
 :root {
-  --app-font-sans: 'Outfit', 'Inter', sans-serif;
+  --app-font-sans: 'Poppins', sans-serif;
   --app-font-serif: 'Playfair Display', Georgia, serif;
   --app-font-mono: Menlo, monospace;
   
