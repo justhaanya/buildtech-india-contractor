@@ -34,18 +34,20 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
       {/* Main Navbar */}
       <header className="sticky top-0 z-40 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-        <div className="container mx-auto px-4 md:px-8 h-20 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 shrink-0">
-            <div className="bg-primary p-1.5 md:p-2 rounded-sm text-primary-foreground">
-              <Hammer className="h-5 w-5 md:h-6 md:w-6" />
-            </div>
-            <div className="flex flex-col">
-              <span className="font-bold text-base md:text-2xl leading-none text-foreground tracking-tight">BUILDTECH INDIA</span>
-              <span className="text-[9px] md:text-xs font-medium text-muted-foreground uppercase tracking-widest">Contractor</span>
-            </div>
-          </Link>
+        <div className="container mx-auto px-4 md:px-8 flex flex-col md:flex-row md:h-20 md:items-center md:justify-between py-2 md:py-0">
+          <div className="flex items-center justify-center md:justify-start">
+            <Link href="/" className="flex items-center gap-2 shrink-0">
+              <div className="bg-primary p-1.5 md:p-2 rounded-sm text-primary-foreground">
+                <Hammer className="h-5 w-5 md:h-6 md:w-6" />
+              </div>
+              <div className="flex flex-col">
+                <span className="font-bold text-base md:text-2xl leading-none text-foreground tracking-tight">BUILDTECH INDIA</span>
+                <span className="text-[9px] md:text-xs font-medium text-muted-foreground uppercase tracking-widest">Contractor</span>
+              </div>
+            </Link>
+          </div>
 
-          <nav className="flex items-center gap-3 md:gap-8 overflow-x-auto scrollbar-hide">
+          <nav className="flex items-center justify-center md:justify-end gap-3 md:gap-8 overflow-x-auto scrollbar-hide mt-2 md:mt-0 pb-1 md:pb-0">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
