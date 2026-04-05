@@ -143,20 +143,20 @@ export default function About() {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 <div className="bg-primary text-white rounded-sm p-5 text-center">
-                  <span className="text-3xl md:text-4xl font-bold block"><AnimatedCounter target={30} suffix="+" /></span>
-                  <span className="text-sm text-white/80 mt-1 block">Years in Thane</span>
+                  <span className="text-2xl md:text-3xl font-bold block"><AnimatedCounter target={30} suffix="+" /></span>
+                  <span className="text-xs font-semibold text-white/80 mt-1 block">Years in Thane</span>
                 </div>
                 <div className="border border-border rounded-sm p-5 text-center">
-                  <span className="text-3xl md:text-4xl font-bold text-foreground block"><AnimatedCounter target={500} suffix="+" /></span>
-                  <span className="text-sm text-muted-foreground mt-1 block">Projects Done</span>
+                  <span className="text-2xl md:text-3xl font-bold text-foreground block"><AnimatedCounter target={500} suffix="+" /></span>
+                  <span className="text-xs font-semibold text-muted-foreground mt-1 block">Projects Done</span>
                 </div>
                 <div className="border border-border rounded-sm p-5 text-center">
-                  <span className="text-3xl md:text-4xl font-bold text-foreground block"><AnimatedCounter target={1000} suffix="+" /></span>
-                  <span className="text-sm text-muted-foreground mt-1 block">Happy Families</span>
+                  <span className="text-2xl md:text-3xl font-bold text-foreground block"><AnimatedCounter target={1000} suffix="+" /></span>
+                  <span className="text-xs font-semibold text-muted-foreground mt-1 block">Happy Families</span>
                 </div>
                 <div className="bg-primary text-white rounded-sm p-5 text-center">
-                  <span className="text-3xl md:text-4xl font-bold block">100%</span>
-                  <span className="text-sm text-white/80 mt-1 block">Client Satisfaction</span>
+                  <span className="text-2xl md:text-3xl font-bold block">100%</span>
+                  <span className="text-xs font-semibold text-white/80 mt-1 block">Client Satisfaction</span>
                 </div>
               </div>
             </div>
