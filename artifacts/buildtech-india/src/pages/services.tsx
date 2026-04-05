@@ -2,14 +2,14 @@ import { Link } from "wouter";
 import { Home, Wrench, Paintbrush, Layers, Droplets, Zap, HardHat, Settings, CheckCircle, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-import imgConstruction from "@assets/IMG-20260404-WA0078_(2)_1775329211681.jpg";
-import imgRenovation from "@assets/IMG-20260404-WA0041_(3)_1775329211692.jpg";
-import imgTiling from "@assets/IMG-20260404-WA0077_(3)_1775329211707.jpg";
-import imgPainting from "@assets/IMG-20260404-WA0090_(2)_1775329211711.jpg";
-import imgWaterproofing from "@assets/IMG-20260404-WA0100_(2)_1775329211715.jpg";
-import imgPlumbing from "@assets/IMG-20260404-WA0073_(3)_1775329211690.jpg";
-import imgElectrical from "@assets/IMG-20260404-WA0068_(3)_1775329211699.jpg";
-import imgCeiling from "@assets/IMG-20260404-WA0086_(2)_1775329211685.jpg";
+const imgConstruction = "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80";
+const imgRenovation = "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=800&q=80";
+const imgTiling = "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&q=80";
+const imgPainting = "https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=800&q=80";
+const imgWaterproofing = "https://images.unsplash.com/photo-1632759145351-1d592919f522?w=800&q=80";
+const imgPlumbing = "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=800&q=80";
+const imgElectrical = "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&q=80";
+const imgCeiling = "https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=800&q=80";
 
 const services = [
   {
