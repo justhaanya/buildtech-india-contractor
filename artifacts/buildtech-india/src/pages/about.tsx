@@ -135,11 +135,11 @@ export default function About() {
               ref={quote.ref}
               className={`space-y-6 transition-all duration-700 delay-200 ${quote.visible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-8"}`}
             >
-              <div className="relative pl-6 border-l-2 border-primary/40">
-                <blockquote className="text-lg text-foreground/80 italic leading-relaxed">
+              <div className="bg-muted/50 rounded-sm p-6 md:p-8 border-l-3 border-primary">
+                <blockquote className="text-xl md:text-2xl text-foreground/80 italic leading-relaxed">
                   "Every wall I build, every floor I tile — I do it as if it is my own home. That is my promise."
                 </blockquote>
-                <p className="mt-3 text-sm font-semibold text-primary tracking-wide">— Sayyed Aslam, Founder</p>
+                <p className="mt-4 text-base font-semibold text-primary">— Sayyed Aslam, Founder</p>
               </div>
               <div className="grid grid-cols-2 gap-4">
                 <div className="bg-primary text-white rounded-sm p-5 text-center">
