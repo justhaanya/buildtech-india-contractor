@@ -57,20 +57,20 @@ export default function Home() {
           className="absolute inset-0 w-full h-full"
           style={{ objectFit: "cover", objectPosition: "center center" }}
         />
-        <div className="absolute inset-0" style={{ background: "rgba(10, 37, 64, 0.6)" }} />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-[rgba(10,37,64,0.65)] to-black/80" />
 
-        <div className="relative z-10 text-center px-4 md:px-8 max-w-4xl mx-auto py-8 md:py-0">
-          <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm text-primary-foreground px-4 py-2 rounded-sm mb-6 border border-white/20">
+        <div className="relative z-10 text-center px-6 md:px-12 max-w-4xl mx-auto py-16 md:py-24">
+          <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md text-primary-foreground px-5 py-2.5 rounded-full mb-8 border border-white/20">
             <Award className="h-4 w-4 text-primary" />
             <span className="text-sm font-semibold tracking-wider uppercase text-white/90">30+ Years of Trusted Experience in Thane</span>
           </div>
 
-          <h1 className="text-3xl md:text-6xl font-bold text-white mb-4 md:mb-6 leading-tight tracking-tight drop-shadow-lg">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 md:mb-8 leading-[1.1] tracking-tight" style={{ textShadow: "0 2px 20px rgba(0,0,0,0.4)" }}>
             We <span className="text-primary">Build</span> Your<br />
             Dream Into Reality
           </h1>
 
-          <p className="text-base md:text-xl text-white/80 mb-6 md:mb-10 max-w-2xl mx-auto leading-relaxed drop-shadow">
+          <p className="text-base md:text-xl text-white/85 mb-8 md:mb-12 max-w-2xl mx-auto leading-relaxed" style={{ textShadow: "0 1px 8px rgba(0,0,0,0.3)" }}>
             BUILDTECH INDIA CONTRACTOR — Thane's most trusted local contractor. From foundations to finishing, we build with pride, precision, and care.
           </p>
 
@@ -78,7 +78,7 @@ export default function Home() {
             <Button
               asChild
               size="lg"
-              className="text-lg font-bold px-8 py-6 rounded-sm shadow-lg bg-primary hover:bg-primary/90"
+              className="text-lg font-bold px-8 py-6 rounded-lg shadow-[0_4px_20px_rgba(197,69,12,0.5)] bg-primary hover:bg-primary/90"
               data-testid="button-call-now"
             >
               <a href="tel:9833717707">
@@ -90,7 +90,7 @@ export default function Home() {
               asChild
               size="lg"
               variant="outline"
-              className="text-lg font-bold px-8 py-6 rounded-sm border-white/30 text-white hover:bg-white/10 bg-white/5 backdrop-blur-sm"
+              className="text-lg font-bold px-8 py-6 rounded-lg border-white/30 text-white hover:bg-white/10 bg-white/5 backdrop-blur-sm"
               data-testid="button-get-quote"
             >
               <Link href="/contact">Get Free Quote</Link>
