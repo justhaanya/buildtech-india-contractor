@@ -1,4 +1,6 @@
 import { Switch, Route, Router as WouterRouter, useLocation } from "wouter";
+import { useBrowserLocation } from "wouter/use-browser-location";
+import type { BaseLocationHook } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -16,6 +18,51 @@ import Projects from "@/pages/projects";
 import Contact from "@/pages/contact";
 
 const queryClient = new QueryClient();
+const githubPagesBase =
+  (import.meta.env.BASE_URL || "/").replace(/\/$/, "") === "."
+    ? ""
+    : (import.meta.env.BASE_URL || "/").replace(/\/$/, "");
+
+function stripGithubPagesBase(path: string) {
+  if (!githubPagesBase || githubPagesBase === "/") return path || "/";
+
+  const lowerPath = path.toLowerCase();
+  const lowerBase = githubPagesBase.toLowerCase();
+
+  if (lowerPath === lowerBase || lowerPath === `${lowerBase}/`) return "/";
+  if (lowerPath.startsWith(`${lowerBase}/`)) {
+    return path.slice(githubPagesBase.length) || "/";
+  }
+
+  return path || "/";
+}
+
+function addGithubPagesBase(path: string) {
+  if (!githubPagesBase || githubPagesBase === "/") return path;
+  if (path.startsWith("http") || path.startsWith("#") || path.startsWith("?")) {
+    return path;
+  }
+
+  const lowerPath = path.toLowerCase();
+  const lowerBase = githubPagesBase.toLowerCase();
+
+  if (lowerPath === lowerBase || lowerPath.startsWith(`${lowerBase}/`)) {
+    return path;
+  }
+
+  return `${githubPagesBase}${path.startsWith("/") ? "" : "/"}${path}`;
+}
+
+const useGithubPagesLocation: BaseLocationHook = (options) => {
+  const [location, navigate] = useBrowserLocation(options);
+
+  return [
+    stripGithubPagesBase(location),
+    (to, navigationOptions) => navigate(addGithubPagesBase(to), navigationOptions),
+  ];
+};
+
+useGithubPagesLocation.hrefs = (href) => addGithubPagesBase(href);
 
 function Router() {
   return (
@@ -43,13 +90,10 @@ function AnimatedRouter() {
 }
 
 function App() {
-  const rawBase = (import.meta.env.BASE_URL || "/").replace(/\/$/, "") || "/";
-  const routerBase = rawBase === "." ? "/" : rawBase;
-
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <WouterRouter base={routerBase}>
+        <WouterRouter hook={useGithubPagesLocation}>
           <ScrollToTop />
           <Layout>
             <AnimatedRouter />
