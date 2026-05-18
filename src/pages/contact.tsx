@@ -121,7 +121,7 @@ export default function Contact() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <motion.a
               href="tel:9833717707"
-              className="flex items-center gap-3 bg-white text-primary font-bold px-8 py-4 rounded-lg text-lg hover:bg-white/90 transition-all shadow-lg"
+              className="flex w-full sm:w-auto items-center justify-center gap-3 bg-white text-primary font-bold px-5 md:px-8 py-4 rounded-lg text-base md:text-lg hover:bg-white/90 transition-all shadow-lg"
               data-testid="button-call-primary"
               {...hoverLift}
             >
@@ -130,7 +130,7 @@ export default function Contact() {
             </motion.a>
             <motion.a
               href="tel:8652311123"
-              className="flex items-center gap-3 bg-white/10 text-white font-bold px-8 py-4 rounded-lg text-lg hover:bg-white/20 transition-all border border-white/20"
+              className="flex w-full sm:w-auto items-center justify-center gap-3 bg-white/10 text-white font-bold px-5 md:px-8 py-4 rounded-lg text-base md:text-lg hover:bg-white/20 transition-all border border-white/20"
               data-testid="button-call-secondary"
               {...hoverLift}
             >
@@ -141,7 +141,7 @@ export default function Contact() {
               href="https://wa.me/919833717707"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-3 bg-green-500 text-white font-bold px-8 py-4 rounded-lg text-lg hover:bg-green-600 transition-all shadow-lg"
+              className="flex w-full sm:w-auto items-center justify-center gap-3 bg-green-500 text-white font-bold px-5 md:px-8 py-4 rounded-lg text-base md:text-lg hover:bg-green-600 transition-all shadow-lg"
               data-testid="button-whatsapp-contact"
               {...hoverLift}
             >

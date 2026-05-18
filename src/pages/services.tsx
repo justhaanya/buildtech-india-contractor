@@ -129,12 +129,12 @@ export default function Services() {
                     decoding="async"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[rgba(0,0,0,0.92)] via-[rgba(0,0,0,0.7)] to-[rgba(0,0,0,0.35)]" />
-                  <div className="absolute bottom-4 left-5 flex items-center gap-3 bg-black/40 backdrop-blur-md px-3.5 py-2.5 rounded-xl shadow-[0_18px_40px_-22px_rgba(0,0,0,0.9)]">
+                  <div className="absolute bottom-4 left-4 right-4 flex min-w-0 items-center gap-3 bg-black/40 backdrop-blur-md px-3.5 py-2.5 rounded-xl shadow-[0_18px_40px_-22px_rgba(0,0,0,0.9)]">
                     <div className="bg-white/15 backdrop-blur-[10px] w-11 h-11 rounded-full flex items-center justify-center shadow-lg shadow-black/30">
                       <service.icon className="h-5 w-5 text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.65)]" />
                     </div>
-                    <div>
-                      <h3 className="font-bold text-lg md:text-xl text-white leading-tight drop-shadow-[0_8px_22px_rgba(0,0,0,0.7)]">
+                    <div className="min-w-0">
+                      <h3 className="font-bold text-base md:text-xl text-white leading-tight drop-shadow-[0_8px_22px_rgba(0,0,0,0.7)]">
                         {service.title}
                       </h3>
                       <span className="text-[13px] text-white/95 font-semibold tracking-wide drop-shadow-[0_8px_22px_rgba(0,0,0,0.7)]">
@@ -143,9 +143,9 @@ export default function Services() {
                     </div>
                   </div>
                 </div>
-                <div className="p-8 space-y-3 transition-transform duration-300">
+                <div className="p-5 md:p-8 space-y-3 transition-transform duration-300">
                   <p className="text-gray-300 mb-3 leading-[1.6] text-sm md:text-base">{service.desc}</p>
-                  <ul className="grid grid-cols-2 gap-2">
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {service.points.map((point) => (
                       <li key={point} className="flex items-center gap-2 text-sm text-gray-200">
                         <CheckCircle className="h-4 w-4 text-primary shrink-0" />
@@ -207,7 +207,7 @@ export default function Services() {
               <Button
                 asChild
                 size="lg"
-                className="text-lg font-bold px-9 py-6 rounded-xl bg-primary hover:bg-primary/90 shadow-[0_12px_32px_-12px_rgba(249,115,22,0.7)] hover:shadow-[0_18px_42px_-12px_rgba(249,115,22,0.85)]"
+                className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap text-sm md:text-lg font-bold px-5 md:px-9 py-4 md:py-6 rounded-xl bg-primary hover:bg-primary/90 shadow-[0_12px_32px_-12px_rgba(249,115,22,0.7)] hover:shadow-[0_18px_42px_-12px_rgba(249,115,22,0.85)]"
                 data-testid="button-call-services"
               >
                 <a href="tel:9833717707">
@@ -221,7 +221,7 @@ export default function Services() {
                 asChild
                 size="lg"
                 variant="outline"
-                className="text-lg font-bold px-9 py-6 rounded-xl border-white/30 text-white hover:bg-white/10 bg-transparent shadow-[0_12px_32px_-14px_rgba(0,0,0,0.35)]"
+                className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap text-sm md:text-lg font-bold px-5 md:px-9 py-4 md:py-6 rounded-xl border-white/30 text-white hover:bg-white/10 bg-transparent shadow-[0_12px_32px_-14px_rgba(0,0,0,0.35)]"
                 data-testid="button-quote-services"
               >
                 <Link href="/contact">Get a Free Quote</Link>

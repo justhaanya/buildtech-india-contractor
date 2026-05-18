@@ -124,6 +124,12 @@
   * {
     @apply border-border;
   }
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    overflow-x: hidden;
+  }
   body {
     @apply bg-background text-foreground antialiased font-sans;
     line-height: 1.75;
@@ -152,18 +158,18 @@
 }
 
 section:not([data-full-width]) {
-  padding: 72px 24px;
+  padding: 64px 0;
 }
 
 @media (min-width: 768px) {
   section:not([data-full-width]) {
-    padding: 104px 48px;
+    padding: 104px 0;
   }
 }
 
 @media (min-width: 1280px) {
   section:not([data-full-width]) {
-    padding: 120px 56px;
+    padding: 120px 0;
   }
 }
 

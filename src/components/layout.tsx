@@ -14,15 +14,15 @@ export function Layout({ children }: { children: React.ReactNode }) {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-background">
+    <div className="min-h-screen flex flex-col bg-background overflow-x-hidden">
       <div className="bg-foreground text-background py-2 px-4 md:px-8 text-sm flex justify-between items-center">
         <div className="hidden md:block font-medium">
           Shop No.5, Panchganga Road, Thane (W), Mumbai
         </div>
-        <div className="flex gap-4 w-full md:w-auto justify-center md:justify-end">
-          <a href="tel:9833717707" className="hover:text-primary transition-colors flex items-center gap-2">
+        <div className="flex gap-3 sm:gap-4 w-full md:w-auto justify-center md:justify-end min-w-0">
+          <a href="tel:9833717707" className="hover:text-primary transition-colors flex items-center gap-2 min-w-0">
             <Phone className="h-4 w-4" />
-            <span className="font-medium">+91 9833717707</span>
+            <span className="font-medium whitespace-nowrap">+91 9833717707</span>
           </a>
           <span className="hidden md:inline">|</span>
           <a href="tel:8652311123" className="hover:text-primary transition-colors hidden md:inline-flex items-center gap-2">
@@ -45,7 +45,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             </Link>
           </div>
 
-          <nav className="flex items-center justify-center md:justify-end gap-4 md:gap-8 overflow-x-auto scrollbar-hide mt-2 md:mt-0 pb-1 md:pb-0">
+          <nav className="flex w-full max-w-full items-center justify-start sm:justify-center md:justify-end gap-4 md:gap-8 overflow-x-auto scrollbar-hide mt-2 md:mt-0 pb-1 md:pb-0">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -66,7 +66,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         </div>
       </header>
 
-      <main className="flex-1">
+      <main className="flex-1 overflow-x-hidden">
         {children}
       </main>
 

@@ -112,7 +112,7 @@ export default function Home() {
               <Button
                 asChild
                 size="lg"
-                className="text-lg font-bold px-8 py-5 rounded-2xl shadow-[0_18px_60px_-28px_rgba(197,69,12,0.65)] bg-primary hover:bg-primary/90"
+                className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap text-sm md:text-lg font-bold px-5 md:px-8 py-4 md:py-5 rounded-2xl shadow-[0_18px_60px_-28px_rgba(197,69,12,0.65)] bg-primary hover:bg-primary/90"
                 data-testid="button-call-now"
               >
                 <a href="tel:9833717707">
@@ -126,7 +126,7 @@ export default function Home() {
                 asChild
                 size="lg"
                 variant="outline"
-                className="text-lg font-bold px-8 py-5 rounded-2xl border-white/30 text-white hover:bg-white/10 bg-white/5 backdrop-blur-sm"
+                className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap text-sm md:text-lg font-bold px-5 md:px-8 py-4 md:py-5 rounded-2xl border-white/30 text-white hover:bg-white/10 bg-white/5 backdrop-blur-sm"
                 data-testid="button-get-quote"
               >
                 <Link href="/contact">Get Free Quote</Link>
@@ -187,7 +187,7 @@ export default function Home() {
                 ))}
               </ul>
               <motion.div {...hoverLift}>
-                <Button asChild className="rounded-lg font-bold px-8" size="lg" data-testid="button-learn-more">
+                <Button asChild className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap rounded-lg font-bold px-5 md:px-8" size="lg" data-testid="button-learn-more">
                   <Link href="/about">Learn More About Us</Link>
                 </Button>
               </motion.div>
@@ -336,7 +336,7 @@ export default function Home() {
               </Link>
             </Button>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             {recentProjects.map((project, i) => (
               <motion.div
                 key={project.title}
@@ -350,7 +350,7 @@ export default function Home() {
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-[220px] object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="w-full h-56 sm:h-[220px] object-cover transition-transform duration-500 group-hover:scale-105"
                     style={{ filter: "brightness(1.05) contrast(1.05)" }}
                     loading="lazy"
                     decoding="async"
@@ -397,7 +397,7 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <motion.div {...hoverLift}>
-              <Button asChild size="lg" className="text-lg font-bold px-8 py-6 rounded-lg bg-primary hover:bg-primary/90 shadow-lg" data-testid="button-call-cta">
+              <Button asChild size="lg" className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap text-sm md:text-lg font-bold px-5 md:px-8 py-4 md:py-6 rounded-lg bg-primary hover:bg-primary/90 shadow-lg" data-testid="button-call-cta">
                 <a href="tel:9833717707">
                   <Phone className="mr-2 h-5 w-5" />
                   Call: 98337 17707
@@ -405,7 +405,7 @@ export default function Home() {
               </Button>
             </motion.div>
             <motion.div {...hoverLift}>
-              <Button asChild size="lg" variant="outline" className="text-lg font-bold px-8 py-6 rounded-lg border-white/30 text-white hover:bg-white/10 bg-transparent" data-testid="button-contact-cta">
+              <Button asChild size="lg" variant="outline" className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap text-sm md:text-lg font-bold px-5 md:px-8 py-4 md:py-6 rounded-lg border-white/30 text-white hover:bg-white/10 bg-transparent" data-testid="button-contact-cta">
                 <Link href="/contact">Send a Message</Link>
               </Button>
             </motion.div>

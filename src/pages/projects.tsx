@@ -115,7 +115,7 @@ export default function Projects() {
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-[250px] object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="w-full h-56 md:h-[250px] object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                     decoding="async"
                     style={{ objectFit: "cover", filter: "brightness(1.05) contrast(1.05)" }}
@@ -157,7 +157,7 @@ export default function Projects() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <motion.div {...hoverLift}>
-              <Button asChild size="lg" className="text-lg font-bold px-8 py-6 rounded-lg bg-primary hover:bg-primary/90" data-testid="button-call-projects">
+              <Button asChild size="lg" className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap text-sm md:text-lg font-bold px-5 md:px-8 py-4 md:py-6 rounded-lg bg-primary hover:bg-primary/90" data-testid="button-call-projects">
                 <a href="tel:9833717707">
                   <Phone className="mr-2 h-5 w-5" />
                   Call: 98337 17707
@@ -165,7 +165,7 @@ export default function Projects() {
               </Button>
             </motion.div>
             <motion.div {...hoverLift}>
-              <Button asChild size="lg" variant="outline" className="text-lg font-bold px-8 py-6 rounded-lg border-white/30 text-white hover:bg-white/10 bg-transparent" data-testid="button-quote-projects">
+              <Button asChild size="lg" variant="outline" className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap text-sm md:text-lg font-bold px-5 md:px-8 py-4 md:py-6 rounded-lg border-white/30 text-white hover:bg-white/10 bg-transparent" data-testid="button-quote-projects">
                 <Link href="/contact">Request a Quote</Link>
               </Button>
             </motion.div>

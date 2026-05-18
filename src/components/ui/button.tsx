@@ -54,7 +54,7 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       const slotProps = props as unknown as React.ComponentPropsWithoutRef<typeof Slot>
 
       return (
-        <motion.div {...springHover} className="inline-block" ref={ref as any}>
+        <motion.div {...springHover} className="inline-block max-w-full" ref={ref as any}>
           <Slot className={cn(buttonVariants({ variant, size, className }))} {...slotProps} />
         </motion.div>
       )

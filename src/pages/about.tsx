@@ -125,7 +125,7 @@ export default function About() {
               <p className="text-muted-foreground leading-relaxed mb-8">
                 Based in Panchganga Road, Thane (W), we are not a company you call from an ad — we are your neighbors. Our clients recommend us to their children, and their children come back to us. That is the trust we have built over three decades.
               </p>
-              <Button asChild size="lg" className="rounded-lg font-bold px-8" data-testid="button-contact-owner">
+              <Button asChild size="lg" className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap rounded-lg font-bold px-5 md:px-8" data-testid="button-contact-owner">
                 <a href="tel:9833717707">
                   <Phone className="mr-2 h-5 w-5" />
                   Speak with Sayyed Aslam
@@ -221,7 +221,7 @@ export default function About() {
             ))}
           </div>
           <div className={`text-center transition-all duration-700 delay-700 ${trustSection.visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}>
-            <Button asChild size="lg" className="rounded-lg font-bold px-8" data-testid="button-get-quote-about">
+            <Button asChild size="lg" className="w-full sm:w-auto whitespace-normal sm:whitespace-nowrap rounded-lg font-bold px-5 md:px-8" data-testid="button-get-quote-about">
               <Link href="/contact">Get Your Free Quote</Link>
             </Button>
           </div>
