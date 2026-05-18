@@ -75,10 +75,6 @@ export default function Projects() {
       <motion.section
         className="py-20 md:py-28 bg-background"
         data-testid="section-gallery"
-        initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
-        transition={{ duration: 0.6 }}
       >
         <div className="container mx-auto px-4 md:px-8">
           <div className="flex flex-wrap gap-3 justify-center mb-10" data-testid="filter-categories">
@@ -105,10 +101,6 @@ export default function Projects() {
                 key={project.id}
                 className="glass-card overflow-hidden transition-all group rounded-2xl border border-border/50 hover:-translate-y-2 hover:scale-[1.02]"
                 data-testid={`card-project-${project.id}`}
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.04 * i }}
                 {...cardHover}
               >
                 <div className="relative rounded-t-2xl overflow-hidden">
