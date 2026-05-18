@@ -176,6 +176,10 @@ function CalendarDayButton({
   className,
   day,
   modifiers,
+  onDrag,
+  onDragEnd,
+  onDragStart,
+  onAnimationStart,
   ...props
 }: React.ComponentProps<typeof DayButton>) {
   const defaultClassNames = getDefaultClassNames()

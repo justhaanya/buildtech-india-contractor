@@ -1,7 +1,7 @@
 import * as React from "react"
 import { Slot } from "@radix-ui/react-slot"
 import { cva, type VariantProps } from "class-variance-authority"
-import { motion } from "framer-motion"
+import { motion, type HTMLMotionProps } from "framer-motion"
 
 import { cn } from "@/lib/utils"
 
@@ -36,9 +36,10 @@ const buttonVariants = cva(
 )
 
 export interface ButtonProps
-  extends React.ButtonHTMLAttributes<HTMLButtonElement>,
+  extends Omit<HTMLMotionProps<"button">, "children">,
     VariantProps<typeof buttonVariants> {
   asChild?: boolean
+  children?: React.ReactNode
 }
 
 const springHover = {
@@ -50,9 +51,11 @@ const springHover = {
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant, size, asChild = false, ...props }, ref) => {
     if (asChild) {
+      const slotProps = props as unknown as React.ComponentPropsWithoutRef<typeof Slot>
+
       return (
         <motion.div {...springHover} className="inline-block" ref={ref as any}>
-          <Slot className={cn(buttonVariants({ variant, size, className }))} {...props} />
+          <Slot className={cn(buttonVariants({ variant, size, className }))} {...slotProps} />
         </motion.div>
       )
     }
