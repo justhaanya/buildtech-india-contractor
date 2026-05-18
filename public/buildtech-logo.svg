@@ -1,0 +1,33 @@
+import logo from "../assets/buildtech-logo.svg";
+<svg width="360" height="120" viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@500&display=swap');
+    .icon { fill:#f97316; }
+    .title { font-family:'Playfair Display', serif; font-weight:700; font-size:36px; letter-spacing:1.6px; fill:#ffffff; }
+    .subtitle { font-family:'Plus Jakarta Sans','Inter',sans-serif; font-weight:500; font-size:14px; letter-spacing:3px; fill:#9ca3af; }
+  </style>
+
+  <!-- Icon: simplified skyline -->
+  <g class="icon" transform="translate(20,18)">
+    <path d="M0 84h80v6H0z" />
+    <path d="M10 38h14v46H10z" />
+    <path d="M30 24h16v60H30z" />
+    <path d="M52 8h14v76H52z" />
+    <rect x="16" y="46" width="2.5" height="10" fill="#fff" fill-opacity="0.2"/>
+    <rect x="36" y="32" width="2.5" height="12" fill="#fff" fill-opacity="0.2"/>
+    <rect x="58" y="18" width="2.5" height="12" fill="#fff" fill-opacity="0.18"/>
+    <rect x="58" y="36" width="2.5" height="12" fill="#fff" fill-opacity="0.18"/>
+    <rect x="36" y="50" width="2.5" height="12" fill="#fff" fill-opacity="0.2"/>
+    <rect x="16" y="60" width="2.5" height="10" fill="#fff" fill-opacity="0.2"/>
+    <rect x="36" y="68" width="2.5" height="10" fill="#fff" fill-opacity="0.2"/>
+    <rect x="58" y="58" width="2.5" height="12" fill="#fff" fill-opacity="0.18"/>
+    <rect x="58" y="76" width="2.5" height="8" fill="#fff" fill-opacity="0.18"/>
+    <path d="M52 8 60 0 66 8" fill="#f97316"/>
+  </g>
+
+  <!-- Text -->
+  <g transform="translate(120,64)">
+    <text class="title" x="0" y="0" dominant-baseline="middle">BUILDTECH INDIA</text>
+    <text class="subtitle" x="2" y="26" dominant-baseline="middle">CONTRACTOR</text>
+  </g>
+</svg>
