@@ -8,13 +8,12 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-import { useSubmitContact } from "@/hooks/use-submit-contact";
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { fadeInUp, hoverLift } from "@/lib/motion-presets";
 
 const contactSchema = z.object({
-  name: z.string().min(2, "Name must be at least 2 characters"),
+  fullname: z.string().min(2, "Name must be at least 2 characters"),
   phone: z.string().min(10, "Please enter a valid phone number").max(15),
   email: z.string().email("Invalid email").optional().or(z.literal("")),
   service: z.string().optional(),
@@ -57,11 +56,12 @@ export default function Contact() {
   const formSection = useScrollReveal();
   const infoSection = useScrollReveal();
   const mapSection = useScrollReveal();
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const form = useForm<ContactForm>({
     resolver: zodResolver(contactSchema),
     defaultValues: {
-      name: "",
+      fullname: "",
       phone: "",
       email: "",
       service: "",
@@ -69,35 +69,43 @@ export default function Contact() {
     },
   });
 
-  const submitContact = useSubmitContact({
-    mutation: {
-      onSuccess: () => {
-        toast({
-          title: "Thank you!",
-          description: "We'll contact you soon. Our team will reach out within 24 hours.",
-        });
-        form.reset();
-      },
-      onError: () => {
-        toast({
-          title: "Something went wrong",
-          description: "Please try again or call us directly.",
-          variant: "destructive",
-        });
-      },
-    },
-  });
+  async function onSubmit(data: ContactForm) {
+    setIsSubmitting(true);
 
-  function onSubmit(data: ContactForm) {
-    submitContact.mutate({
-      data: {
-        name: data.name,
-        phone: data.phone,
-        email: data.email || undefined,
-        service: data.service || undefined,
-        message: data.message,
-      },
-    });
+    try {
+      const response = await fetch("https://formspree.io/f/mojbjqrd", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json",
+        },
+        body: JSON.stringify({
+          fullname: data.fullname,
+          phone: data.phone,
+          email: data.email || "",
+          service: data.service || "",
+          message: data.message,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error("Please try again or call us directly.");
+      }
+
+      toast({
+        title: "Thank you!",
+        description: "Your inquiry has been sent successfully. We'll contact you shortly.",
+      });
+      form.reset();
+    } catch (error) {
+      toast({
+        title: "Something went wrong",
+        description: error instanceof Error ? error.message : "Please try again or call us directly.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
@@ -184,7 +192,7 @@ export default function Contact() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                       <FormField
                         control={form.control}
-                        name="name"
+                        name="fullname"
                         render={({ field }) => (
                           <FormItem>
                             <FormLabel className="font-semibold">Full Name *</FormLabel>
@@ -273,10 +281,10 @@ export default function Contact() {
                       type="submit"
                       size="lg"
                       className="w-full font-bold text-lg py-6 rounded-lg group"
-                      disabled={submitContact.isPending}
+                      disabled={isSubmitting}
                       data-testid="button-submit-contact"
                     >
-                      {submitContact.isPending ? "Sending..." : (
+                      {isSubmitting ? "Sending..." : (
                         <>
                           Send Message
                           <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />

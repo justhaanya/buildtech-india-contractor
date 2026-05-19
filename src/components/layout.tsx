@@ -31,7 +31,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         </div>
       </div>
 
-      <header className="sticky top-0 z-40 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur-md supports-[backdrop-filter]:bg-background/60">
         <div className="container mx-auto px-4 md:px-10 flex flex-col md:flex-row md:h-20 md:items-center md:justify-between py-4 md:py-0 gap-3 md:gap-0">
           <div className="flex items-center justify-center md:justify-start gap-3">
             <Link href="/" className="flex items-center gap-3 shrink-0">
@@ -99,6 +99,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
                   <a href="tel:9833717707" className="hover:text-primary transition-colors">+91 9833717707</a>
                   <a href="tel:8652311123" className="hover:text-primary transition-colors">+91 8652311123</a>
                 </div>
+              </li>
+              <li className="flex items-center gap-3">
+                <div className="font-bold text-primary">E</div>
+                <a href="mailto:buildtect.ic.5115@gmail.com" className="hover:text-primary transition-colors">buildtect.ic.5115@gmail.com</a>
               </li>
             </ul>
           </div>
